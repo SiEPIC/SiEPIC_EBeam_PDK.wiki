@@ -2,10 +2,34 @@
 
 ## DevRec, PinRec
 
-Example component with DevRec and PinRec marking shapes
-
+Here is an example component with all the necessary DevRec and PinRec marking shapes and text labels.  These are necessary to enable the circuit verification and netlist extraction for simulations.
 ![Example component with DevRec and PinRec marking shapes](https://s3.amazonaws.com/edx-course-phot1x-chrostowski/SiEPIC_EBeam_PDK/Component_Rec1.png)
 
-Shapes to be fabricated, drawn on silicon layer
+### Steps to create a component:
 
+1. Shapes to be fabricated, drawn on silicon layer
 ![Shapes to be fabricated, drawn on silicon layer](https://s3.amazonaws.com/edx-course-phot1x-chrostowski/SiEPIC_EBeam_PDK/Component_Rec2.png)
+
+2. Device Recognition layer – DevRec.  We need two shapes:
+* A Box or Polygon shape surrounding the component.  
+* A Text shape, providing a path to the Lumerical INTERCONNECT model library.  The component name (cell name) must match the component name in the library. 
+![Shapes to be fabricated, drawn on silicon layer](https://s3.amazonaws.com/edx-course-phot1x-chrostowski/SiEPIC_EBeam_PDK/Component_Rec3.png)
+
+3. Text description for this component.  Ideally a journal paper reference.  Placed on the Text layer.
+![Text description for this component](https://s3.amazonaws.com/edx-course-phot1x-chrostowski/SiEPIC_EBeam_PDK/Component_Rec4.png)
+
+4. Pin Recognition layer - PinRec.  We need two shapes:
+* A Path shape (only) identifying the pin. The waveguide will be snapped along the path, and at the mid-point. Do not use a Polygon or a Box for this.  The Path is necessary since a) it provides information on the direction the waveguide must go, b) it makes it very easy to detect offset pin-to-waveguide connections and width mismatches.
+* A Text shape, with the name of the pin.  The pins are exported in the netlist by alphabetical order.  Typically numbered left to right, top to bottom.  The pin order must match in the Lumerical Compact Model Library (CML).
+![Pin Recognition layer - PinRec](https://s3.amazonaws.com/edx-course-phot1x-chrostowski/SiEPIC_EBeam_PDK/Component_Rec5.png)
+![Pin Recognition layer - PinRec](https://s3.amazonaws.com/edx-course-phot1x-chrostowski/SiEPIC_EBeam_PDK/Component_Rec6.png)
+Details on the PinRec Text pin label:
+![Pin Recognition layer - PinRec](https://s3.amazonaws.com/edx-course-phot1x-chrostowski/SiEPIC_EBeam_PDK/Component_Rec7.png)
+Details on the PinRec Path pin shape:
+![Pin Recognition layer - PinRec](https://s3.amazonaws.com/edx-course-phot1x-chrostowski/SiEPIC_EBeam_PDK/Component_Rec8.png)
+Note that we require that the pin text label be co-linear and inside the PinRec path (i.e., along the path).  It is easiest to place the pin text at the midpoint of the path, and also the DevRec crossing through the same point.
+
+
+### Notes on hierarchy within components
+
+Hierarchy is permissible, however, all the DevRec and PinRec shapes must be in the component top cell.

@@ -1,11 +1,11 @@
-# Download:
+## Download:
 
 Download the latest release: 
 <a href="https://github.com/lukasc-ubc/SiEPIC_EBeam_PDK/releases">Source code (zip) of the SiEPIC_EBeam_PDK</a>
 
-#Installation instructions:
+##Installation instructions:
 
-##Installation instructions – for KLayout:
+###Installation instructions – for KLayout:
  - Make sure you have <a href="http://www.klayout.de/build.html">KLayout version 0.24.3 or higher</a> installed.  
  - Unzip the PDK.
  - Copy the files from the klayout_dot_config folder (from the zip file) into your KLayout configuration folder: 

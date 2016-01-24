@@ -10,7 +10,7 @@ Download the latest release:
  - Unzip the PDK.
  - Copy the files from the klayout_dot_config folder (from the zip file) into your KLayout configuration folder: 
   - On Linux and OSX, this is $HOME/.klayout
-  - On windows systems, the KLayout configuration folder can be found under C:\Users\YOURUSERNAME\AppData\Roaming\KLayout (64bit)
+  - On windows systems, the KLayout configuration folder can be found under C:\Users\YOURUSERNAME\KLayout
  - Start KLayout
  - You should:
    - get a message (default layer properties file is not configured).

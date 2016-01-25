@@ -6,7 +6,7 @@ Download the latest release:
 ##Installation instructions:
 
 ###Installation instructions – for KLayout:
- - Make sure you have <a href="http://www.klayout.de/build.html">KLayout version 0.24.3 or higher</a> installed.  
+ - Make sure you have <a href="http://www.klayout.de/build.html">KLayout version 0.24.3 or higher</a> installed.  Check that it runs.
  - Unzip the PDK.
  - Copy the files from the klayout_dot_config folder (from the zip file) into your KLayout configuration folder: 
   - On Linux and OSX, this is $HOME/.klayout

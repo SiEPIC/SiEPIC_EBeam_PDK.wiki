@@ -28,7 +28,7 @@ Download the latest release:
  - Menu SiEPIC – SiEPIC configure shortcut keys  (configures the shortcut keys as per other popular layout tools)
 
 ###Installation instructions – for Lumerical INTERCONNECT:
- - To take advantage of the circuit simulations from layout capability, you need <a href=https://www.lumerical.com/tcad-products/interconnect/>Lumerical INTERCONNECT</a> (version INTERCONNECT 2016a (v5.5.758) 2016-02-02 or later) and then need to install the Compact Model Library (CML) provided here.
+ - To take advantage of the circuit simulations from layout capability, you need <a href=https://www.lumerical.com/tcad-products/interconnect/>Lumerical INTERCONNECT</a> (version v5.5.758 2016-02-02 or later) and then need to install the Compact Model Library (CML) provided here.
  - Install the latest version of the CML (e.g., ebeam_v1.2_2016_01_15.cml) found in the folder "Lumerical_EBeam_CML":
   - Open the INTERCONNECT program, and find the “Element Library” window.
   - Right-click on the “Design kits” folder (at the bottom of the “Elements”) and select “Install”.

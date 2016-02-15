@@ -1,5 +1,11 @@
 Welcome to the SiEPIC_EBeam_PDK wiki!
 
+## For users:
+
 * [[PDK installation in KLayout and Lumerical INTERCONNECT|Installation-instructions]]
-* [[Component and PCell Layout requirements|Component-and-PCell-Layout]]
-* [[Compact model requirements|Compact-model-requirements]]
+* [[Component Library description|Component-Library-description]]
+
+## For developers:
+
+* [[Component and PCell Layout requirements -- how to make new components|Component-and-PCell-Layout]]
+* [[Compact model requirements -- how to make new components |Compact-model-requirements]]

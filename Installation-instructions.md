@@ -1,6 +1,9 @@
 ## Download:
 
-Download the latest release: 
+Download the latest development version: 
+<a href="https://github.com/lukasc-ubc/SiEPIC_EBeam_PDK/archive/master.zip">Source code (zip) of the SiEPIC_EBeam_PDK</a>
+
+or the latest stable release: 
 <a href="https://github.com/lukasc-ubc/SiEPIC_EBeam_PDK/releases">Source code (zip) of the SiEPIC_EBeam_PDK</a>
 
 ##Installation instructions:

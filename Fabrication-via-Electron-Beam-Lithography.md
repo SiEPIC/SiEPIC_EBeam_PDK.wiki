@@ -23,7 +23,7 @@
 |:----:|:---------:|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | 1    | Si        | Silicon 220 nm remaining.,Where drawn is 220 nm; elsewhere is 0 nm. Shot pitch = 6 nm.,Recommended for most silicon devices.                                                                                           |
 | 2    | Text      | Text labels for automated measurements.                                                                                                                                                                                |
-| 3    | SEM_ROI   | SEM imaging requests (https://github.com/lukasc-ubc/SiEPIC_EBeam_PDK/wiki/_new#sem-images)                                                                                                                             |
+| 3    | SEM_ROI   | SEM imaging requests (https://github.com/lukasc-ubc/SiEPIC_EBeam_PDK/wiki/Fabrication-via-Electron-Beam-Lithography#sem-images)                                                                                                                             |
 | 4    | Si_p6nm   | Fabricated at the same time as Layer “Si”, except with Shot Pitch Fracturing  of 1 nm. Cost is similar to Layer “Si”. See description below. Recommended for Bragg gratings. Layer is perfectly aligned to Layer “Si”. |
 | 5    | Si_p2nm   | Fabricated at the same time as Layer “Si”, but not aligned to Layer “Si”. Shot Pitch = 2 nm. Cost is 8X higher than Layer “Si”.                                                                                        |
 | 6    | Floorplan | Indicate the assigned area for your layout with a rectangle.                                                                                                                                                           |
@@ -67,4 +67,3 @@ There are numerous tools that can produce the GDS files required for fabrication
 ![](https://i.imgsafe.org/ecce1f7.png)
 
 * See example file “SEM/SEM.GDS”
-

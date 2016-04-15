@@ -43,7 +43,7 @@ For TM mode GCs, the nominal design values are as follows:
 | period          | 0.96  |
 | sub_width       | 0.14 |
 
-**4: Changing structure**
+**4: Changing parameters**
 
  
 * grating width i.e. `duty_cycle and sub_width` : change in grating width ranges from [+20 nm, 0 , -20 nm] where change of 0 nm refers to the nominal design value.

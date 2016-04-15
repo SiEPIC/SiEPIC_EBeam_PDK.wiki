@@ -1,9 +1,11 @@
 # Fabrication via Electron Beam Lithography
 
-* The fabrication is performed by Richard Bojko at the Washington Nanofabrication Facility at the University of Washington, Seattle.  
-* The EBeam tool was purchased by a grant applied for by Prof. Michael Hochberg.  
-* The process development was performed by R. Bojko and M. Hochberg’s group.  
-* Numerous fabrication runs (20+) were performed by L. Chrostowski’s group at UBC, Prof. D. Ratner’s group, and others, since 2011, to stabilize the fabrication process and develop devices.  
+Fabrication via this PDK is available via the [edX silicon photonics course](edx.org/course/silicon-photonics-design-fabrication-ubcx-phot1x), and via direct purchase.
+
+* The fabrication is performed by Shane Patrick at the Washington Nanofabrication Facility at the University of Washington, Seattle.  
+* The EBeam tool was purchased by a grant obtained by Prof. Michael Hochberg.  
+* The process development was performed by Richard Bojko and Michael Hochberg’s group.  
+* Numerous fabrication runs (30+) were performed by L. Chrostowski’s group at UBC, Prof. D. Ratner’s group, and others, since 2011, to stabilize the fabrication process and develop devices.  
 * Fabrication coordination and PDK are provided by the SiEPIC program – www.siepic.ubc.ca.  The fabrication flow has been used by many research groups, some examples which are provided in this document below, and online at the UW web page.  
 * Details on the Ebeam and UW – https://ebeam.mff.uw.edu/ebeamweb
 * Typical cost for a single chip is 1,000-4,000.

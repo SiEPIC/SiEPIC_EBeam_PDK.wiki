@@ -1,5 +1,7 @@
 # SiEPIC-EBeam-PDK KLayout Hotkeys
 
+## KLayout built-in functionality:
+
 * Escape: cancel, or change to "Select" mode
 ### Tool bar:
 * B: Draw a box tool
@@ -25,5 +27,4 @@
 * Ctrl+Shift+R: Resize a wavelength length
 * Shift+O: Snap one component to another (first select object to move; then hover over object you wish to snap to)
 
-### File:
 

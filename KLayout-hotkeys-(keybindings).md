@@ -3,6 +3,7 @@
 ## KLayout built-in functionality:
 
 * Escape: cancel, or change to "Select" mode
+
 ### Tool bar:
 * B: Draw a box tool
 * I: Add an instance of a cell

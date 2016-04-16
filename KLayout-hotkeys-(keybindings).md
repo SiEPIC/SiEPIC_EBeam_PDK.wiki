@@ -10,12 +10,14 @@
 * L: Partial edit of polygons, waveguides
 * P: Create a path, used to define the path for waveguides
 * R: Ruler to make measurements
+
 ### Edit:
-*** Q: Properties**
+* **Q: Properties**
 * Ctrl+C: Copy
 * Ctrl+V: Paste
 * Ctrl+Z: Undo
 * Ctrl+M: Move by
+
 ### File:
 * Ctrl+N: New layout
 * Ctrl+S: Save layout

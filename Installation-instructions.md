@@ -15,7 +15,7 @@ or the latest <a href="https://github.com/lukasc-ubc/SiEPIC_EBeam_PDK/archive/ma
    - On OSX, open the program Terminal.App
    - assuming you downloaded the master.zip, type in: cp -r $HOME/Downloads/SiEPIC_EBeam_PDK-master/klayout_dot_config/* $HOME/.klayout/
   - On windows systems, the KLayout configuration folder can be found under C:\Users\YOURUSERNAME\KLayout
-   - Note: this should place the files in what KLayout calls [Local]; files should **not** go in [Global], which on Windows is the application's installation path, i.e., **don't** put them in C:\Users\YOURUSERNAME\AppData\Roaming\KLayout (64bit)
+   - Note: this should place the files in what <a href="According to http://www.klayout.de/doc/about/macro_editor.html,  ">KLayout's Macro editor</a> calls [Local]; files should **not** go in [Global], which on Windows is the application's installation path, i.e., **don't** put them in C:\Users\YOURUSERNAME\AppData\Roaming\KLayout (64bit)
  - Start KLayout
  - You should:
    - get a message (default layer properties file is not configured).

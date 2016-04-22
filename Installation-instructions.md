@@ -24,13 +24,9 @@ or the latest <a href="https://github.com/lukasc-ubc/SiEPIC_EBeam_PDK/archive/ma
  - File – Setup (Windows) or KLayout – Preferences (OSX)
   - Application – Editing Mode
 	  - turn on “Use editing mode by default”
-  - Application – Layer Properties
-	  - turn on “Use default layer properties file”
-	  - click on the “…” to bring up a file finder window, and locate the file “klayout_Layers_EBeam.lyp”
-	  - turn on “Automatically add other layers”
   - Ok
+ - Menu SiEPIC – SiEPIC configure shortcut keys  (configures the shortcut keys as per other popular layout tools). Check the message at the bottom of the screen which confirms if it was successful.
  - Quit and restart KLayout
- - Menu SiEPIC – SiEPIC configure shortcut keys  (configures the shortcut keys as per other popular layout tools)
 
 ###Installation instructions – for Lumerical INTERCONNECT:
  - To take advantage of the circuit simulations from layout capability, you need <a href=https://www.lumerical.com/tcad-products/interconnect/>Lumerical INTERCONNECT</a> (version v5.5.758 2016-02-02 or later) and then need to install the Compact Model Library (CML) provided here.

@@ -171,6 +171,45 @@ http://dx.doi.org/10.1364/OL.39.005519
   </tr>
 </table></div>
 
+
+### Broadband Directional Coupler, 3-dB
+* CML model: **ebeam_bdc_te1550** and **ebeam_bdc_tm1550**
+* Description: 50/50% broadband directional 3-dB couplers. Two 3-dB couplers can be used to make an unbalanced Mach-Zehnder Interferometer (MZI), showing a large extinction ratio.  The advantage of this device compared to the Y-Branch is that it has 2x2 ports, thus the MZI has two outputs; compared to the directional coupler, it is less wavelength sensitive.
+* Performance: <ul><li>TE polarization operation</li>
+<li>Splitting ratio was extracted from the unbalanced MZI spectra.</li><li>Excess loss negligible</li></ul>
+* Design tools & methodology: MATLAB, 3D-FDTD (Lumerical FDTD Solutions) and eigenmode expansion propagator (MODE Solutions)
+* Reference: Zeqin Lu, Han Yun, Yun Wang, Zhitian Chen, Fan Zhang, Nicolas A. F. Jaeger, Lukas Chrostowski, "Broadband silicon photonic directional coupler using asymmetric-waveguide based phase control", Opt. Express, vol. 23, issue 3: OSA, pp. 3795--3808, 02/2015, http://www.opticsexpress.org/abstract.cfm?URI=oe-23-3-3795
+
+
+### 2×2 Adiabatic 3-dB Coupler
+* CML model: **ebeam_adiabatic_te1550** and **ebeam_adiabatic_tm1550**
+* Description: 50/50% 2×2 broadband adiabatic 3-dB couplers/splitters. Two 3-dB couplers can be used to make an unbalanced Mach-Zehnder Interferometer (MZI), showing a large extinction ratio.  The advantage of this device compared to the Y-Branch is that it has 2x2 ports, thus the MZI has two outputs; compared to the directional coupler, it is less wavelength sensitive.
+* Performance: <ul><li>TE or TM polarization operation</li>
+<li>They seem to work better for rib waveguides.  For strip waveguides, the gap was reduced to increase the interaction.</li><li>Splitting ratio was extracted from the unbalanced MZI spectra.</li><li>Excess loss negligible</li></ul>
+* Design tools & methodology: 3D-FDTD (Lumerical FDTD Solutions) and eigenmode expansion propagator (MODE Solutions)
+* Reference: Han Yun, et al., "2×2 Adiabatic 3-dB Coupler on Silicon-on-Insulator Rib Waveguides", Proc. SPIE, Photonics North 2013, vol. 8915, pp. 89150V, 06/2013 http://dx.doi.org/10.1117/12.2037968
+
+<div class="tg-wrap"><table>
+  <tr>
+    <th colspan="3"></th>
+  </tr>
+  <tr>
+    <td> <figure>
+  <img src="https://i.imgsafe.org/2a400a8.png" alt="1" width ="300" height="300" ><br>
+</figure></td>
+    <td><figure>
+  <img src="https://i.imgsafe.org/2f5fdad.png" alt="2" width = "300" height = "300" ><br>
+</figure></td>
+    <td><figure>
+  <img src="https://i.imgsafe.org/338b3b6.png" alt="2" width = "300" height = "300" ><br>
+</figure></td>
+  </tr>
+</table></div>
+
+
+
+
+# Other components, without a INTERCONNECT Compact model
 ## Grating-assisted contra-directional couplers
 
 * Description: Uniform and apodized add-drop filters without an FSR, using Bragg-grating assisted contra-directional couplers. (De-)Multiplexers can be implemented by cascading multiple of such devices.
@@ -262,29 +301,6 @@ http://dx.doi.org/10.1364/OE.22.004547
   </tr>
 </table></div>
 
-### 2×2 Adiabatic 3-dB Coupler
-* Description: 50/50% 2×2 broadband adiabatic 3-dB couplers/splitters. Two 3-dB couplers can be used to make an unbalanced Mach-Zehnder Interferometer (MZI), showing a large extinction ratio.  The advantage of this device compared to the Y-Branch is that it has 2x2 ports, thus the MZI has two outputs; compared to the directional coupler, it is less wavelength sensitive.
-* Performance: <ul><li>TE or TM polarization operation</li>
-<li>They seem to work better for rib waveguides.  For strip waveguides, the gap was reduced to increase the interaction.</li><li>Splitting ratio was extracted from the unbalanced MZI spectra.</li><li>Excess loss negligible</li></ul>
-* Design tools & methodology: 3D-FDTD (Lumerical FDTD Solutions) and eigenmode expansion propagator (MODE Solutions)
-* Reference: Han Yun, et al., "2×2 Adiabatic 3-dB Coupler on Silicon-on-Insulator Rib Waveguides", Proc. SPIE, Photonics North 2013, vol. 8915, pp. 89150V, 06/2013 http://dx.doi.org/10.1117/12.2037968
-
-<div class="tg-wrap"><table>
-  <tr>
-    <th colspan="3"></th>
-  </tr>
-  <tr>
-    <td> <figure>
-  <img src="https://i.imgsafe.org/2a400a8.png" alt="1" width ="300" height="300" ><br>
-</figure></td>
-    <td><figure>
-  <img src="https://i.imgsafe.org/2f5fdad.png" alt="2" width = "300" height = "300" ><br>
-</figure></td>
-    <td><figure>
-  <img src="https://i.imgsafe.org/338b3b6.png" alt="2" width = "300" height = "300" ><br>
-</figure></td>
-  </tr>
-</table></div>
 
 ### Photonic crystal slot-microcavity
 

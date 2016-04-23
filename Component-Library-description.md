@@ -1,6 +1,6 @@
 # Component Library description
 
-## Waveguide
+## Waveguides
 
 * CML model: **ebeam_wg_integral_1550**
 * Description: strip waveguide for operation around 1550 nm.
@@ -11,7 +11,6 @@
 * Waveguide Height ranging from 210 to 230 nm
 * Model uses interpolation for geometries not in the database
 
-## Strip Waveguide
 ### Strip Waveguides - 400 nm
 * CML model: **ebeam_wg_strip_1550**
 * Description: Fully-etched strip waveguides.  Typical width of 400 nm.
@@ -148,31 +147,7 @@
 </table></div>
 
 
-## Waveguide Bragg Grating
-* CML model: **ebeam_bragg_te1550**
-* Description: Uniform waveguide Bragg gratings, 1st order, TE polarization.  This design provides a simple method of varying the grating strength (kappa).  This allows for apodization.
-* Performance: <ul><li>Kappa ranging from ~0 to 140,000 m-1, for a fixed ∆W = 50 nm, with misalignment technique</li><li> Measured with air cladding; expect reduced kappa with oxide cladding.</li></ul>
-* Design tools & methodology: <ul><li>Hand-drawn layout (kLayout)</li><li> Post-fabrication modeling using Eigenmode (Lumerical MODE Solutions) 3D-FDTD (Lumerical FDTD Solutions)</li></ul>
-* Number of fabrication iterations (separate runs) to get to published results: 1
-* Number of variations fabricated: 10
-* Reference: Xu Wang, et al., "Precise control of the coupling coefficient through destructive interference in silicon waveguide Bragg gratings", Optics Letters, vol. 39, issue 19, pp. 5519-5522, 10/2014
-http://dx.doi.org/10.1364/OL.39.005519
-<div class="tg-wrap"><table>
-  <tr>
-    <th colspan="3"></th>
-  </tr>
-  <tr>
-    <td> <figure>
-  <img src="https://i.imgsafe.org/3f1430d.png" alt="1" width ="300" height="300" ><br>
-</figure></td>
-    <td><figure>
-  <img src="https://i.imgsafe.org/4042553.png" alt="2" width = "300" height = "300" ><br>
-</figure></td>
-  </tr>
-</table></div>
-
-
-### Broadband Directional Coupler, 3-dB
+## Broadband Directional Coupler, 3-dB
 * CML model: **ebeam_bdc_te1550** and **ebeam_bdc_tm1550**
 * Description: 50/50% broadband directional 3-dB couplers. Two 3-dB couplers can be used to make an unbalanced Mach-Zehnder Interferometer (MZI), showing a large extinction ratio.  The advantage of this device compared to the Y-Branch is that it has 2x2 ports, thus the MZI has two outputs; compared to the directional coupler, it is less wavelength sensitive.
 * Performance: <ul><li>TE polarization operation</li>
@@ -181,7 +156,7 @@ http://dx.doi.org/10.1364/OL.39.005519
 * Reference: Zeqin Lu, Han Yun, Yun Wang, Zhitian Chen, Fan Zhang, Nicolas A. F. Jaeger, Lukas Chrostowski, "Broadband silicon photonic directional coupler using asymmetric-waveguide based phase control", Opt. Express, vol. 23, issue 3: OSA, pp. 3795--3808, 02/2015, http://www.opticsexpress.org/abstract.cfm?URI=oe-23-3-3795
 
 
-### 2×2 Adiabatic 3-dB Coupler
+## 2×2 Adiabatic 3-dB Coupler
 * CML model: **ebeam_adiabatic_te1550** and **ebeam_adiabatic_tm1550**
 * Description: 50/50% 2×2 broadband adiabatic 3-dB couplers/splitters. Two 3-dB couplers can be used to make an unbalanced Mach-Zehnder Interferometer (MZI), showing a large extinction ratio.  The advantage of this device compared to the Y-Branch is that it has 2x2 ports, thus the MZI has two outputs; compared to the directional coupler, it is less wavelength sensitive.
 * Performance: <ul><li>TE or TM polarization operation</li>
@@ -207,9 +182,47 @@ http://dx.doi.org/10.1364/OL.39.005519
 </table></div>
 
 
+## Waveguide Bragg Grating
+* CML model: **ebeam_bragg_te1550**
+* Description: Uniform waveguide Bragg gratings, 1st order, TE polarization.  This design provides a simple method of varying the grating strength (kappa).  This allows for apodization.
+* Performance: <ul><li>Kappa ranging from ~0 to 140,000 m-1, for a fixed ∆W = 50 nm, with misalignment technique</li><li> Measured with air cladding; expect reduced kappa with oxide cladding.</li></ul>
+* Design tools & methodology: <ul><li>Hand-drawn layout (kLayout)</li><li> Post-fabrication modeling using Eigenmode (Lumerical MODE Solutions) 3D-FDTD (Lumerical FDTD Solutions)</li></ul>
+* Number of fabrication iterations (separate runs) to get to published results: 1
+* Number of variations fabricated: 10
+* Reference: Xu Wang, et al., "Precise control of the coupling coefficient through destructive interference in silicon waveguide Bragg gratings", Optics Letters, vol. 39, issue 19, pp. 5519-5522, 10/2014
+http://dx.doi.org/10.1364/OL.39.005519
+<div class="tg-wrap"><table>
+  <tr>
+    <th colspan="3"></th>
+  </tr>
+  <tr>
+    <td> <figure>
+  <img src="https://i.imgsafe.org/3f1430d.png" alt="1" width ="300" height="300" ><br>
+</figure></td>
+    <td><figure>
+  <img src="https://i.imgsafe.org/4042553.png" alt="2" width = "300" height = "300" ><br>
+</figure></td>
+  </tr>
+</table></div>
 
 
-# Other components, without a INTERCONNECT Compact model
+## Disconnected waveguides
+
+* CML model: **ebeam_disconnected_te1550** and **ebeam_disconnected_tm1550**
+* Description: This component models what happens for a blunt waveguide ending (500 x 220 nm). Such a disconnect is identified as an error during layout verification, however, this effect is included in the Library for completeness to understand what happens when a port is left disconnected.  This was modelled by 3D-FDTD, and data saved as S11 parameters. The device has one port. 
+
+This model is automatically used to simulate what happens when a component's pins are not terminated (see ebeam_terminator_te1550) or otherwise connected.
+INTERCONNECT assumes that there is no reflection from disconnected ports; the assumption is that there is a perfect matching between the component and whatever is outside (perfectly absorbing).  This isn't physically correct. In order to account for the reflections from disconnected ports, the SiEPIC PDK in KLayout automatically adds this component to every disconnected port found in the layout. 
+
+## Waveguide termination
+
+* CML model: **ebeam_terminator_te1550** and **ebeam_terminator_tm1550**
+* Description: Unused ports on components should be terminated to avoid reflections (see ebeam_disconnected_te1550). This terminator is a nano-taper that spreads the light into the oxide.  Even if a waveguide crosses near this taper end, the reflection is minimal (this is included in this model, 1 µm away, so the model is a worst-case reflection).
+
+# Other components, without an INTERCONNECT Compact model, and not embedded in the KLayout SiEPIC-EBeam-PDK.
+
+These components can be found in the following folder: [Dropbox](https://www.dropbox.com/sh/1z4h72a4ngotvx6/AACsg9EHvPbl5Nyto63MPEmda?dl=0)
+
 ## Grating-assisted contra-directional couplers
 
 * Description: Uniform and apodized add-drop filters without an FSR, using Bragg-grating assisted contra-directional couplers. (De-)Multiplexers can be implemented by cascading multiple of such devices.
@@ -415,16 +428,3 @@ The SWG-based directional coupler has lower sensitivity to changes of central wa
   </tr>
 </table></div>
 
-
-## Disconnected waveguides
-
-* CML model: **ebeam_disconnected_te1550** and **ebeam_disconnected_tm1550**
-* Description: This component models what happens for a blunt waveguide ending (500 x 220 nm). Such a disconnect is identified as an error during layout verification, however, this effect is included in the Library for completeness to understand what happens when a port is left disconnected.  This was modelled by 3D-FDTD, and data saved as S11 parameters. The device has one port. 
-
-This model is automatically used to simulate what happens when a component's pins are not terminated (see ebeam_terminator_te1550) or otherwise connected.
-INTERCONNECT assumes that there is no reflection from disconnected ports; the assumption is that there is a perfect matching between the component and whatever is outside (perfectly absorbing).  This isn't physically correct. In order to account for the reflections from disconnected ports, the SiEPIC PDK in KLayout automatically adds this component to every disconnected port found in the layout. 
-
-## Waveguide termination
-
-* CML model: **ebeam_terminator_te1550** and **ebeam_terminator_tm1550**
-* Description: Unused ports on components should be terminated to avoid reflections (see ebeam_disconnected_te1550). This terminator is a nano-taper that spreads the light into the oxide.  Even if a waveguide crosses near this taper end, the reflection is minimal (this is included in this model, 1 µm away, so the model is a worst-case reflection).

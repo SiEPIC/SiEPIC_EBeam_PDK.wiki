@@ -4,7 +4,7 @@ This tutorial demonstrates how to create a custom component in both KLayout and 
 
 Requirements: 
  - existing data for the compact model, previously verified to be working in INTERCONNECT.  e.g., S-Parameters ([ebeam_taper_475_500_te1550_sparams.txt](https://github.com/lukasc-ubc/SiEPIC_EBeam_PDK/files/233660/ebeam_taper_475_500_te1550_sparams.txt))
-- existing layout for the component (start with the PCell ebeam_taper_te1550)
+- existing layout for the component (start with the PCell ebeam_taper_te1550); we start with a layout that already has the required marking layers, as described in the [[Component-and-PCell-Layout wiki page|Component-and-PCell-Layout]]
 
 Desired Outcome:
  - Compact model in INTERCONNECT, called Custom::ebeam_taper_475_500_te1550
@@ -63,6 +63,8 @@ Replace with Lumerical_INTERCONNECT_library=Custom/ebeam_user, then "Apply":
 ![image](https://cloud.githubusercontent.com/assets/15843200/14770717/089a36da-0a2d-11e6-94c0-96f40775b4f4.png)
 
 Continue using the "Next" button. Similarly, replace Lumerical_INTERCONNECT_component=ebeam_taper_te1550 with Lumerical_INTERCONNECT_component=ebeam_taper_475_500_te1550, and "Apply".
+
+You may add some text descriptions about your component. Use Layer "10_Text", and place a Text object inside the DevRec layer. e.g., "Ref: journal paper xxx"
 
 Rename the top cell in your layout (the one that contains the taper) to be ebeam_taper_475_500_te1550
 
@@ -123,4 +125,3 @@ The GDS label needs to be updated to read "Design Kits" instead of "Custom": Lum
 Save the GDS.
 
 Distribute the two files: ebeam_user.cml, and the gds.  Installation of the two files by the users is similar, namely INTERCONNECT > Element Library > Design Kits > Install, and in KLayout, place the GDS in the "libraries" folder and restart KLayout.
-

@@ -4,7 +4,8 @@ This tutorial demonstrates how to create a custom component in both KLayout and 
 
 Requirements: 
  - existing data for the compact model, previously verified to be working in INTERCONNECT.  e.g., S-Parameters ([ebeam_taper_475_500_te1550_sparams.txt](https://github.com/lukasc-ubc/SiEPIC_EBeam_PDK/files/233660/ebeam_taper_475_500_te1550_sparams.txt))
-- existing layout for the component (start with the PCell ebeam_taper_te1550); we start with a layout that already has the required marking layers, as described in the [[Component-and-PCell-Layout wiki page|Component-and-PCell-Layout]]
+
+ - existing layout for the component (start with the PCell ebeam_taper_te1550); we start with a layout that already has the required marking layers, as described in the [[Component-and-PCell-Layout wiki page|Component-and-PCell-Layout]]
 
 Desired Outcome:
  - Compact model in INTERCONNECT, called Custom::ebeam_taper_475_500_te1550

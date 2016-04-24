@@ -154,6 +154,7 @@
 <li>Splitting ratio was extracted from the unbalanced MZI spectra.</li><li>Excess loss negligible</li></ul>
 * Design tools & methodology: MATLAB, 3D-FDTD (Lumerical FDTD Solutions) and eigenmode expansion propagator (MODE Solutions)
 * Reference: Zeqin Lu, Han Yun, Yun Wang, Zhitian Chen, Fan Zhang, Nicolas A. F. Jaeger, Lukas Chrostowski, "Broadband silicon photonic directional coupler using asymmetric-waveguide based phase control", Opt. Express, vol. 23, issue 3: OSA, pp. 3795--3808, 02/2015, http://www.opticsexpress.org/abstract.cfm?URI=oe-23-3-3795
+* more details: https://github.com/lukasc-ubc/SiEPIC_EBeam_PDK/tree/master/Documentation/Broadband_DC
 
 
 ## 2×2 Adiabatic 3-dB Coupler
@@ -427,4 +428,3 @@ The SWG-based directional coupler has lower sensitivity to changes of central wa
 </figure></td>
   </tr>
 </table></div>
-

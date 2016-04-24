@@ -2,6 +2,8 @@
 
 This tutorial demonstrates how to create a custom component in both KLayout and INTERCONNECT, so that you can perform verification and circuit simulations.
 
+This is based on a fixed GDS layout.  The design has fixed dimensions, and isn't parameterized. This is the simplest case.
+
 Requirements: 
  - existing data for the compact model, previously verified to be working in INTERCONNECT.  e.g., S-Parameters ([ebeam_taper_475_500_te1550_sparams.txt](https://github.com/lukasc-ubc/SiEPIC_EBeam_PDK/files/233660/ebeam_taper_475_500_te1550_sparams.txt))
 

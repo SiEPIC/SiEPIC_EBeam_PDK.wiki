@@ -40,9 +40,11 @@ or the latest <a href="https://github.com/lukasc-ubc/SiEPIC_EBeam_PDK/archive/ma
  - More details on installation instructions and the CML models are provided in the PDF file "ebeam_Lumerical_CML_User_Guide_xxx.pdf". More info on CMLs can be found on <a href="https://kb.lumerical.com/en/pic_cml.html">Lumerical's CML page</a> and <a href="https://kb.lumerical.com/en/ref_install_compact_model_library.html">Lumerical's CML installation page</a>.  For more information about how to use INTERCONNECT, please visit the <a href="https://kb.lumerical.com/en/index.html">Lumerical Knowledge Base</a>.
 
 
-# Trouble shooting.
+## Trouble-shooting:
 
-## Launch INTERCONNECT simulation button, or menu item SiEPIC > INTERCONNECT, doesn't work:
+###Launch INTERCONNECT simulation doesn't work:
+
+The icon in the Toolbar, or the menu item SiEPIC > INTERCONNECT, doesn't do anything...
 
 ![image](https://cloud.githubusercontent.com/assets/15843200/14871243/4a7c30fc-0c95-11e6-8b32-12aba87e335a.png)
 

@@ -13,3 +13,4 @@ Welcome to the SiEPIC_EBeam_PDK wiki!
 * [[Component and PCell Layout requirements -- how to make new components|Component-and-PCell-Layout]]
 * [[Compact model requirements -- how to make new components |Compact-model-requirements]]
 * [[Tutorial on creating a matching Compact Model in INTERCONNECT and a KLayout cell|Example-of-KLayout-INTERCONNECT-custom-component]]
+* [[Example on creating layout PCell in KLayout|KLayout-PCell-script]]

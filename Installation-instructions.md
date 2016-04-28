@@ -63,7 +63,7 @@ Possible cause is that the path to INTERCONNECT in KLayout does not match where 
 3) then find "INTERCONNECT - Launch Lumerical INTERCONNECT".  Scroll down to the bottom where the application paths are defined:
 ![image](https://cloud.githubusercontent.com/assets/15843200/14871319/eb27d13c-0c95-11e6-9678-65a129f3b042.png)
 
-4) Find your platform (win = Windows, darwin = OSX, linux = Linux). Check if this is correct.  If not, edit the path according to where INTERCONNECT is installed.  Note the "\\" for windows should be there.
+4) Find your platform (win = Windows, darwin = OSX, linux = Linux). Check if this is correct.  If not, edit the path according to where INTERCONNECT is installed.  Note the "\\\\" for windows should be there.
 
 ##Layers are missing, or other SiEPIC-PDK errors
 

@@ -64,3 +64,15 @@ Possible cause is that the path to INTERCONNECT in KLayout does not match where 
 ![image](https://cloud.githubusercontent.com/assets/15843200/14871319/eb27d13c-0c95-11e6-9678-65a129f3b042.png)
 
 4) Find your platform (win = Windows, darwin = OSX, linux = Linux). Check if this is correct.  If not, edit the path according to where INTERCONNECT is installed.  Note the "\\" for windows should be there.
+
+##Layers are missing, or other SiEPIC-PDK errors
+
+Double-check that the PDK is installed in the correct folder, called [Local].
+
+On windows, this is C:\Users\USERNAME\KLayout
+
+This shows up in KLayout as a [Local]
+
+Perhaps you installed it somewhere else, e.g., [Global]?  More info on folder locations:  http://www.klayout.de/doc/about/macro_editor.html
+
+![](https://edxuploads.s3.amazonaws.com/14612256581985082.png)

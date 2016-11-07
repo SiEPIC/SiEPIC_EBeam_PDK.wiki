@@ -90,15 +90,15 @@
   </tr>
   <tr>
     <td> <figure>
-  <img src="https://i.imgsafe.org/852adf1.jpg" alt="1" width ="300" height="300" ><br>
+  <img src="https://i.imgsafe.org/852adf1.jpg" alt="1" width ="300" ><br>
   <figcaption>Fig.1 - SEM of op view of the sub-wavelength grating coupler.</figcaption>
 </figure></td>
     <td><figure>
-  <img src="https://i.imgsafe.org/876f53f.jpg" alt="2" width = "300" height = "300" ><br>
+  <img src="https://i.imgsafe.org/876f53f.jpg" alt="2" width = "300" ><br>
   <figcaption>Fig.2 - SEM of side view of the sub-wavelength grating coupler.</figcaption>
 </figure></td>
     <td><figure>
-  <img src="https://i.imgsafe.org/88253e7.jpg" alt="3"  width ="300" height="300"><br>
+  <img src="https://i.imgsafe.org/88253e7.jpg" alt="3"  width ="300" ><br>
   <figcaption>Fig.3 - Measured spectra of 11 identical sub-wavelength grating couplers. </figcaption>
 </figure></td>
   </tr>
@@ -112,19 +112,19 @@
     <th>Details</th></tr>
 <tr>
     <td>Uniform</td>
-    <td>YunWang, et al., “Focusing sub-wavelength grating couplers with low back<br>reflections for rapid prototyping of silicon photonic circuits”, Optics Express,<br>08/2014</td>
+    <td>Yun Wang, et al., “Focusing sub-wavelength grating couplers with low back reflections for rapid prototyping of silicon photonic circuits”, Optics Express, 08/2014</td>
     <td><ul><li>Fully-etched fiber-waveguide grating couplers with sub-wavelength gratings.</li>
             <li>TE – 4.1 dB loss, 30.6 nm 1-dB bandwidth, XXº incident angle.</li>
             <li>TM – 3.7 dB loss, 47.5 nm 1-dB bandwidth, XXº incident angle.</li>
             <li>Repeatable results</li></ul></td></tr>
 <tr>
     <td>Apodized</td>
-    <td>YunWang, et al., “Apodized focusing fully etched sub-wavelength grating couplers”.<br>Photonics Journal, 2015</td>
+    <td>Yun Wang, et al., “Apodized focusing fully etched sub-wavelength grating couplers”. Photonics Journal, 2015</td>
     <td><ul><li>Reduced insertion loss.</li> <li>TE – 3.2 dB loss, 36 nm 1-dB bandwidth, -24 dB back,reflections, -31º incident angle</li><li>TM – 3.3 dB loss, 37 nm 1-dB bandwidth, -21 dB back,reflections, 10º incident angle</li><li>Less repeatable results</li></ul></td>
   </tr>
   <tr>
     <td>Broadband</td>
-    <td>YunWang, et al., “Design of Broadband<br>Sub-Wavelength Grating Couplers with Low Back Reflection”, Optics Letters,<br>9/2015</td>
+    <td>Yun Wang, et al., “Design of Broadband Sub-Wavelength Grating Couplers with Low Back Reflection”, Optics Letters,<br>9/2015</td>
     <td><ul><li>Increased bandwidth, but slightly lower coupling efficiency</li><li>TE – X dB loss, X nm 1-dB bandwidth, XXº incident angle</li><li>TM – X dB loss, X nm 1-dB bandwidth, XXº incident angle</li><li>Small Fabry-Perot ripples 0.08 dB due to the low reflections (-23 dB)</li><li>Repeatable results</li></ul></td>
   </tr>
 </table></div>
@@ -144,10 +144,10 @@
   </tr>
   <tr>
     <td> <figure>
-  <img src="https://i.imgsafe.org/6fbf586.jpg" alt="1" width ="300" height="300" ><br>
+  <img src="https://i.imgsafe.org/6fbf586.jpg" alt="1" width ="300" ><br>
 </figure></td>
     <td><figure>
-  <img src="https://i.imgsafe.org/7904e9d.jpg" alt="2" width = "300" height = "300" ><br>
+  <img src="https://i.imgsafe.org/7904e9d.jpg" alt="2" width = "300"  ><br>
 </figure></td>
   </tr>
 </table></div>
@@ -177,13 +177,13 @@
   </tr>
   <tr>
     <td> <figure>
-  <img src="https://i.imgsafe.org/2a400a8.png" alt="1" width ="300" height="300" ><br>
+  <img src="https://i.imgsafe.org/2a400a8.png" alt="1" width ="300" ><br>
 </figure></td>
     <td><figure>
-  <img src="https://i.imgsafe.org/2f5fdad.png" alt="2" width = "300" height = "300" ><br>
+  <img src="https://i.imgsafe.org/2f5fdad.png" alt="2" width = "300" ><br>
 </figure></td>
     <td><figure>
-  <img src="https://i.imgsafe.org/338b3b6.png" alt="2" width = "300" height = "300" ><br>
+  <img src="https://i.imgsafe.org/338b3b6.png" alt="2" width = "300"  ><br>
 </figure></td>
   </tr>
 </table></div>
@@ -204,10 +204,10 @@ http://dx.doi.org/10.1364/OL.39.005519
   </tr>
   <tr>
     <td> <figure>
-  <img src="https://i.imgsafe.org/3f1430d.png" alt="1" width ="300" height="300" ><br>
+  <img src="https://i.imgsafe.org/3f1430d.png" alt="1" width ="300"  ><br>
 </figure></td>
     <td><figure>
-  <img src="https://i.imgsafe.org/4042553.png" alt="2" width = "300" height = "300" ><br>
+  <img src="https://i.imgsafe.org/4042553.png" alt="2" width = "300" ><br>
 </figure></td>
   </tr>
 </table></div>
@@ -246,7 +246,7 @@ These components can be found in the following folder: [Dropbox](https://www.dro
   </tr>
   <tr>
     <td> <figure>
-  <img src="https://i.imgsafe.org/89dde8b.png" alt="1" width ="600" height="300" ><br>
+  <img src="https://i.imgsafe.org/89dde8b.png" alt="1" width ="600"  ><br>
 </figure></td>
   </tr>
 </table></div>
@@ -263,10 +263,10 @@ These components can be found in the following folder: [Dropbox](https://www.dro
   </tr>
   <tr>
     <td> <figure>
-  <img src="https://i.imgsafe.org/2b62a0b.png" alt="1" width ="300" height="300" ><br>
+  <img src="https://i.imgsafe.org/2b62a0b.png" alt="1" width ="300"  ><br>
 </figure></td>
     <td><figure>
-  <img src="https://i.imgsafe.org/260760d.png" alt="2" width = "300" height = "300" ><br>
+  <img src="https://i.imgsafe.org/260760d.png" alt="2" width = "300"  ><br>
 </figure></td>
   </tr>
 </table></div>
@@ -282,10 +282,10 @@ These components can be found in the following folder: [Dropbox](https://www.dro
   </tr>
   <tr>
     <td> <figure>
-  <img src="https://i.imgsafe.org/c232a3e.png" alt="1" width ="300" height="300" ><br>
+  <img src="https://i.imgsafe.org/c232a3e.png" alt="1" width ="300"  ><br>
 </figure></td>
     <td><figure>
-  <img src="https://i.imgsafe.org/c265534.png" alt="2" width = "300" height = "300" ><br>
+  <img src="https://i.imgsafe.org/c265534.png" alt="2" width = "300" ><br>
 </figure></td>
   </tr>
 </table></div>
@@ -295,7 +295,7 @@ These components can be found in the following folder: [Dropbox](https://www.dro
 * Description: We designed and fabricated a two-mode SOI ring resonator for MDM systems. By optimizing the device parameters, we have ensured that each mode is treated equally within the ring. Using adiabatic Bezier curves in the ring bends, our ring demonstrated a signal-to-crosstalk ratio above 18 dB for both modes at the through and drop ports. We conclude that the ring resonator has the potential for filtering and switching for MDM systems on SOI.
 
 * Performance:<br><figure>
-  <img src="https://i.imgsafe.org/73862c6.png" alt="2" width = "400" height = "200" ><br>
+  <img src="https://i.imgsafe.org/73862c6.png" alt="2" width = "400"  ><br>
 </figure>
 * Design tools & methodology:<ul><li>3D FDTD (Lumerical Solutions) </li>
 <li> 3D EME (FIMMWAVE) </li> <li> Scripted mask layout (Mentor Graphics Pyxis)</li></ul>
@@ -310,13 +310,13 @@ http://dx.doi.org/10.1364/OE.22.004547
   </tr>
   <tr>
     <td> <figure>
-  <img src="https://i.imgsafe.org/7236e71.png" alt="1" width ="300" height="300" ><br>
+  <img src="https://i.imgsafe.org/7236e71.png" alt="1" width ="300"  ><br>
 </figure></td>
     <td><figure>
-  <img src="https://i.imgsafe.org/720289b.png" alt="2" width = "300" height = "300" ><br>
+  <img src="https://i.imgsafe.org/720289b.png" alt="2" width = "300" ><br>
 </figure></td>
     <td><figure>
-  <img src="https://i.imgsafe.org/7275e6a.png" alt="2" width = "300" height = "300" ><br>
+  <img src="https://i.imgsafe.org/7275e6a.png" alt="2" width = "300"  ><br>
 </figure></td>
   </tr>
 </table></div>
@@ -338,7 +338,7 @@ http://dx.doi.org/10.1063/1.4799963
   </tr>
   <tr>
     <td> <figure>
-  <img src="https://i.imgsafe.org/12a0df0.png" alt="1" width ="500" height="300" ><br>
+  <img src="https://i.imgsafe.org/12a0df0.png" alt="1" width ="500"><br>
 </figure></td>
   </tr>
 </table></div>
@@ -359,10 +359,10 @@ http://dx.doi.org/10.1063/1.4799963
   </tr>
   <tr>
     <td> <figure>
-  <img src="https://i.imgsafe.org/c0af441.png" alt="1" width ="300" height="300" ><br>
+  <img src="https://i.imgsafe.org/c0af441.png" alt="1" width ="300" ><br>
 </figure></td>
     <td> <figure>
-  <img src="https://i.imgsafe.org/bd54035.png" alt="1" width ="300" height="300" ><br>
+  <img src="https://i.imgsafe.org/bd54035.png" alt="1" width ="300" ><br>
 </figure></td>
   </tr>
 </table></div>
@@ -385,10 +385,10 @@ The SWG-based directional coupler has lower sensitivity to changes of central wa
   </tr>
   <tr>
     <td> <figure>
-  <img src="https://i.imgsafe.org/4bf12ee.png" alt="1" width ="300" height="300" ><br>
+  <img src="https://i.imgsafe.org/4bf12ee.png" alt="1" width ="300"  ><br>
 </figure></td>
     <td> <figure>
-  <img src="https://i.imgsafe.org/48c891a.png" alt="1" width ="300" height="300" ><br>
+  <img src="https://i.imgsafe.org/48c891a.png" alt="1" width ="300" ><br>
 </figure></td>
   </tr>
 </table></div>
@@ -409,7 +409,7 @@ The SWG-based directional coupler has lower sensitivity to changes of central wa
   </tr>
   <tr>
     <td> <figure>
-  <img src="https://i.imgsafe.org/2747166.png" alt="1" width ="300" height="300" ><br>
+  <img src="https://i.imgsafe.org/2747166.png" alt="1" width ="300"  ><br>
 </figure></td>
   </tr>
 </table></div>
@@ -430,7 +430,7 @@ The SWG-based directional coupler has lower sensitivity to changes of central wa
   </tr>
   <tr>
     <td> <figure>
-  <img src="https://i.imgsafe.org/dab7bb8.png" alt="1" width ="300" height="300" ><br>
+  <img src="https://i.imgsafe.org/dab7bb8.png" alt="1" width ="300"  ><br>
 </figure></td>
   </tr>
 </table></div>

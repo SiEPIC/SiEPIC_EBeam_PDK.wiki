@@ -1,4 +1,4 @@
-# Fabrication via Electron Beam Lithography
+# Fabrication via Electron Beam Lithography at the Washington Nanofabrication Facility (WNF)
 
 Fabrication via this PDK is available via the [edX silicon photonics course](edx.org/course/silicon-photonics-design-fabrication-ubcx-phot1x), and via direct purchase.
 

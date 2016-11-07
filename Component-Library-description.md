@@ -11,9 +11,9 @@
 * Waveguide Height ranging from 210 to 230 nm
 * Model uses interpolation for geometries not in the database
 
-### Strip Waveguides - 400 nm
+### Strip Waveguides - 500 nm
 * CML model: **ebeam_wg_strip_1550**
-* Description: Fully-etched strip waveguides.  Typical width of 400 nm.
+* Description: Fully-etched strip waveguides.  Typical width of 500 nm.
 * Performance: <ul> <li>SiEPIC & UBC researchers typically use 500 nm for TE and TM.</li>
 <li>In paper, 400 nm was used.  A variety of write methods were explored which have trade-off of write-time vs. loss.</li></ul>
 * Design tools & methodology: Cut-back method for determining loss
@@ -34,6 +34,8 @@
 </table></div>
 
 ### Strip Waveguides – Spiral – 500 nm, TE and TM
+* CML model: **ebeam_wg_strip_1550** (same model as a regular waveguide, ignoring bends)
+* Layout: **spiral** in **EBeam PCells**
 * Description: <ul><li> Fully-etched strip waveguides. Width of 500 nm. </li>
 <li>SiEPIC & UBC researchers typically use 500 nm for TE and TM. </li>
 <li>SiEPIC runs use 4th Lens, 2-pass field shift writing, with default 6 nm shot pitch, 8 nA beam current.</li>
@@ -61,6 +63,10 @@
   </tr>
 </table></div>
 
+### Waveguide Bump 
+* CML model: **ebeam_wg_strip_1550**  (same model as a regular waveguide, ignoring bends)
+* Layout: **waveguide_bump** in **EBeam PCells**
+* Description: Used to make a slightly longer waveguide within the same amount of space, e.g., 20 µm, plus 50 nm.
 
 ## Grating Couplers
 

@@ -25,10 +25,10 @@
   </tr>
   <tr>
     <td> <figure>
-  <img src="https://i.imgsafe.org/e1a50a6.png" alt="1" width ="300" height="300" ><br>
+  <img src="https://i.imgsafe.org/e1a50a6.png" alt="1" width ="300"  ><br>
 </figure></td>
     <td><figure>
-  <img src="https://i.imgsafe.org/ae09a23.png" alt="2" width = "300" height = "300" ><br>
+  <img src="https://i.imgsafe.org/ae09a23.png" alt="2" width = "300"  ><br>
 </figure></td>
   </tr>
 </table></div>
@@ -47,18 +47,18 @@
   </tr>
   <tr>
     <td> <figure>
-  <img src="https://i.imgsafe.org/e56d8da.png" alt="1" width ="300" height="300" ><br>
+  <img src="https://i.imgsafe.org/e56d8da.png" alt="1" width ="300"  ><br>
 </figure></td>
     <td><figure>
-  <img src="https://i.imgsafe.org/e79bd3e.png" alt="2" width = "300" height = "300" ><br>
+  <img src="https://i.imgsafe.org/e79bd3e.png" alt="2" width = "300"><br>
 </figure></td>
   </tr>
   <tr>
     <td> <figure>
-  <img src="https://i.imgsafe.org/e7cb1fb.png" alt="1" width ="300" height="300" ><br>
+  <img src="https://i.imgsafe.org/e7cb1fb.png" alt="1" width ="300" ><br>
 </figure></td>
     <td><figure>
-  <img src="https://i.imgsafe.org/e81a3bd.png" alt="2" width = "300" height = "300" ><br>
+  <img src="https://i.imgsafe.org/e81a3bd.png" alt="2" width = "300"  ><br>
 </figure></td>
   </tr>
 </table></div>

@@ -52,6 +52,12 @@ OSX:
 
 ## Trouble-shooting:
 
+###Errors in INTERCONNECT ::MC_
+
+The following errors appear in INTERCONNECT when using this PDK.  Please ignore these.  They are warnings and do not affect the simulations.
+![image](https://s3.amazonaws.com/edx-course-phot1x-chrostowski/2016T3/INTERCONNECT_MC_warning.png)
+
+
 ###Launch INTERCONNECT simulation doesn't work:
 
 The icon in the Toolbar, or the menu item SiEPIC > INTERCONNECT, doesn't do anything...

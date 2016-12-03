@@ -39,7 +39,7 @@ or the latest <a href="https://github.com/lukasc-ubc/SiEPIC_EBeam_PDK/archive/ma
   - To use the E-beam elements, simply drag and drop the elements into the schematic editor.
  - More details on installation instructions and the CML models are provided in the PDF file "ebeam_Lumerical_CML_User_Guide_xxx.pdf". More info on CMLs can be found on <a href="https://kb.lumerical.com/en/pic_cml.html">Lumerical's CML page</a> and <a href="https://kb.lumerical.com/en/ref_install_compact_model_library.html">Lumerical's CML installation page</a>.  For more information about how to use INTERCONNECT, please visit the <a href="https://kb.lumerical.com/en/index.html">Lumerical Knowledge Base</a>.
 
-## Installation videos:
+## Installation videos for KLayout:
 
 Windows:
 

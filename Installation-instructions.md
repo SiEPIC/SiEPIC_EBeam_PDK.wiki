@@ -12,18 +12,15 @@ or the latest <a href="https://github.com/lukasc-ubc/SiEPIC_EBeam_PDK/archive/ma
  - Unzip the PDK.
  - Copy the files from the klayout_dot_config folder (from the zip file) into your KLayout configuration folder: 
   - On Linux and OSX, this is $HOME/.klayout
-   - On OSX, open the program Terminal.App
-    - assuming you downloaded the master.zip, type in: cp -r $HOME/Downloads/SiEPIC_EBeam_PDK-master/klayout_dot_config/* $HOME/.klayout/
-  - On windows systems, the KLayout configuration folder can be found under C:\Users\YOURUSERNAME\KLayout
-   - Note: this should place the files in what <a href="http://www.klayout.de/doc/about/macro_editor.html">KLayout's Macro editor</a> calls [Local]; files should **not** go in [Global], which on Windows is the application's installation path, i.e., **don't** put them in C:\Users\YOURUSERNAME\AppData\Roaming\KLayout (64bit)
+  - On OSX, open the program Terminal.App.  Assuming you downloaded the master.zip, type in: cp -r $HOME/Downloads/SiEPIC_EBeam_PDK-master/klayout_dot_config/* $HOME/.klayout/
+  - On windows systems, the KLayout configuration folder can be found under C:\Users\YOURUSERNAME\KLayout.  Note: this should place the files in what <a href="http://www.klayout.de/doc/about/macro_editor.html">KLayout's Macro editor</a> calls [Local]; files should **not** go in [Global], which on Windows is the application's installation path, i.e., **don't** put them in C:\Users\YOURUSERNAME\AppData\Roaming\KLayout (64bit)
  - Start KLayout
  - You should:
    - get a message (default layer properties file is not configured).
    - see a top-level menu called “SiEPIC”
    - If you don’t see these, the SiEPIC klayout files are not correctly installed. Go back to the KLayout configuration installation above.
  - File – Setup (Windows) or KLayout – Preferences (OSX)
-  - Application – Editing Mode
-	  - turn on “Use editing mode by default”
+  - Application – Editing Mode. turn on “Use editing mode by default”
   - Ok
  - Menu SiEPIC – SiEPIC configure shortcut keys  (configures the shortcut keys as per other popular layout tools). Check the message at the bottom of the screen which confirms if it was successful.
  - Quit and restart KLayout

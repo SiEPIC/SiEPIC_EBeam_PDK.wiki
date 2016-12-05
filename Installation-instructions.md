@@ -44,7 +44,7 @@ Windows:
 
 OSX:
 
-[![PDK installation in OSX](http://img.youtube.com/vi/YO6WR-dVekU/0.jpg)](https://www.youtube.com/watch?v= YO6WR-dVekU)
+[![PDK installation in OSX](http://img.youtube.com/vi/YO6WR-dVekU/0.jpg)](https://www.youtube.com/watch?v=YO6WR-dVekU)
 
 
 ## Trouble-shooting:

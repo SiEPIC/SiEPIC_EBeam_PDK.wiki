@@ -19,7 +19,7 @@ Here is an example component with all the necessary DevRec and PinRec marking sh
 ![Text description for this component](https://s3.amazonaws.com/edx-course-phot1x-chrostowski/SiEPIC_EBeam_PDK/Component_Rec4.png)
 
 4. OPTICAL PINS - Pin Recognition layer - PinRec. We need two shapes:
- * A Path shape (only) identifying the pin. The waveguide will be snapped along the path, and at the mid-point. Do not use a Polygon or a Box for this.  The Path is necessary since a) it provides information on the direction the waveguide must go, b) it makes it very easy to detect offset pin-to-waveguide connections and width mismatches.
+ * A Path shape (only) identifying the pin. The waveguide will be snapped along the path, and at the mid-point. Do not use a Polygon or a Box for this.  The Path is necessary since a) it provides information on the direction the waveguide must go, b) it makes it very easy to detect offset pin-to-waveguide connections and width mismatches.  The Path is used to identify it as an optical pin.
  * A Text shape, with the name of the pin.  It must be located exactly in the mid-point of the Path shape.  The pins are exported in the netlist by alphabetical order.  Typically numbered left to right, top to bottom.  The pin order must match in the Lumerical Compact Model Library (CML).
 ![Pin Recognition layer - PinRec](https://s3.amazonaws.com/edx-course-phot1x-chrostowski/SiEPIC_EBeam_PDK/Component_Rec5.png)
 ![Pin Recognition layer - PinRec](https://s3.amazonaws.com/edx-course-phot1x-chrostowski/SiEPIC_EBeam_PDK/Component_Rec6.png)
@@ -29,8 +29,8 @@ Details on the PinRec Path pin shape:
 ![Pin Recognition layer - PinRec](https://s3.amazonaws.com/edx-course-phot1x-chrostowski/SiEPIC_EBeam_PDK/Component_Rec8.png)
 Note that we require that the pin text label be at the midpoint of the path.  We recommend having the DevRec crossing through the same midpoints of all pins.
 
-4. ELECTRICAL PINS - Pin Recognition layer - PinRec. We need two shapes:
- * A Box shape (only) identifying the pin. Do not use a Path for this.  The Box is used to identify it as an electrical connection.
+5. ELECTRICAL PINS - Pin Recognition layer - PinRec. We need two shapes:
+ * A Box shape (only) identifying the pin. Do not use a Path for this.  The Box is used to identify it as an electrical pin.
  * A Text shape, with the name of the pin.  It must be located inside the Box shape.  The pins are exported in the netlist by alphabetical order.  The pin order must match in the Lumerical Compact Model Library (CML).
 
 

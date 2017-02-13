@@ -11,8 +11,8 @@ Here is an example component with all the necessary DevRec and PinRec marking sh
 ![Shapes to be fabricated, drawn on silicon layer](https://s3.amazonaws.com/edx-course-phot1x-chrostowski/SiEPIC_EBeam_PDK/Component_Rec2.png)
 
 2. Device Recognition layer – DevRec.  We need two shapes:
-* A Box or Polygon shape surrounding the component.  
-* A Text shape, providing a path to the Lumerical INTERCONNECT model library.  The component name (cell name) must match the component name in the library. 
+ * A Box or Polygon shape surrounding the component.  
+ * A Text shape, providing a path to the Lumerical INTERCONNECT model library.  The component name (cell name) must match the component name in the library. 
 ![Shapes to be fabricated, drawn on silicon layer](https://s3.amazonaws.com/edx-course-phot1x-chrostowski/SiEPIC_EBeam_PDK/Component_Rec3.png)
 
 3. Text description for this component.  Ideally a journal paper reference.  Placed on the Text layer.

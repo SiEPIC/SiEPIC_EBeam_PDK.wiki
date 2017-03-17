@@ -78,7 +78,7 @@ Possible cause is that the path to INTERCONNECT in KLayout does not match where 
 
 4) Find your platform (win = Windows, darwin = OSX, linux = Linux). Check if this is correct.  If not, edit the path according to where INTERCONNECT is installed.  Note the "\\\\" for windows should be there.
 
-##Layers are missing, or other SiEPIC-PDK errors
+## Layers are missing, or other SiEPIC-PDK errors
 
 Double-check that the PDK is installed in the correct folder, called [Local].
 

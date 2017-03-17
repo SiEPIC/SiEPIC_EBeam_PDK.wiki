@@ -5,9 +5,9 @@ Download the latest release:
 
 or the latest <a href="https://github.com/lukasc-ubc/SiEPIC_EBeam_PDK/archive/master.zip">development version</a>.
 
-##Installation instructions:
+## Installation instructions:
 
-###Installation instructions – for KLayout:
+### Installation instructions – for KLayout:
  - Make sure you have <a href="http://www.klayout.de/build.html">KLayout version 0.24.3 or higher</a> installed.  Check that it runs.
  - Unzip the PDK.
  - Copy the files from the klayout_dot_config folder (from the zip file) into your KLayout configuration folder: 
@@ -25,7 +25,7 @@ or the latest <a href="https://github.com/lukasc-ubc/SiEPIC_EBeam_PDK/archive/ma
  - Menu SiEPIC – SiEPIC configure shortcut keys  (configures the shortcut keys as per other popular layout tools). Check the message at the bottom of the screen which confirms if it was successful.
  - Quit and restart KLayout
 
-###Installation instructions – for Lumerical INTERCONNECT:
+### Installation instructions – for Lumerical INTERCONNECT:
  - To take advantage of the circuit simulations from layout capability, you need <a href=https://www.lumerical.com/tcad-products/interconnect/>Lumerical INTERCONNECT</a> (version v5.5.758 2016-02-02 or later) and then need to install the Compact Model Library (CML) provided here.
  - Install the latest version of the CML (e.g., ebeam_v1.2_2016_01_15.cml) found in the folder "Lumerical_EBeam_CML":
    - Open the INTERCONNECT program, and find the “Element Library” window.
@@ -49,13 +49,13 @@ OSX:
 
 ## Trouble-shooting:
 
-###Errors in INTERCONNECT ::MC_
+### Errors in INTERCONNECT ::MC_
 
 The following errors appear in INTERCONNECT when using this PDK.  Please ignore these.  They are warnings and do not affect the simulations.
 ![image](https://s3.amazonaws.com/edx-course-phot1x-chrostowski/2016T3/INTERCONNECT_MC_warning.png)
 
 
-###Launch INTERCONNECT simulation doesn't work:
+### Launch INTERCONNECT simulation doesn't work:
 
 The icon in the Toolbar, or the menu item SiEPIC > INTERCONNECT, doesn't do anything...
 

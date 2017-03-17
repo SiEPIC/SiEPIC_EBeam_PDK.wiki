@@ -20,20 +20,20 @@ or the latest <a href="https://github.com/lukasc-ubc/SiEPIC_EBeam_PDK/archive/ma
    - see a top-level menu called “SiEPIC”
    - If you don’t see these, the SiEPIC klayout files are not correctly installed. Go back to the KLayout configuration installation above.
  - File – Setup (Windows) or KLayout – Preferences (OSX)
-  - Application – Editing Mode. turn on “Use editing mode by default”
-  - Ok
+   - Application – Editing Mode. turn on “Use editing mode by default”
+   - Ok
  - Menu SiEPIC – SiEPIC configure shortcut keys  (configures the shortcut keys as per other popular layout tools). Check the message at the bottom of the screen which confirms if it was successful.
  - Quit and restart KLayout
 
 ###Installation instructions – for Lumerical INTERCONNECT:
  - To take advantage of the circuit simulations from layout capability, you need <a href=https://www.lumerical.com/tcad-products/interconnect/>Lumerical INTERCONNECT</a> (version v5.5.758 2016-02-02 or later) and then need to install the Compact Model Library (CML) provided here.
  - Install the latest version of the CML (e.g., ebeam_v1.2_2016_01_15.cml) found in the folder "Lumerical_EBeam_CML":
-  - Open the INTERCONNECT program, and find the “Element Library” window.
-  - Right-click on the “Design kits” folder (at the bottom of the “Elements”) and select “Install”.
-  - Select the E-beam CML file for the “Compact Model Library Package” (the CML file from the ZIP archive provided here)
-  - Set the “Destination Folder” (any folder on your computer), and then click “OK”.
-  - Now the elements should be available in a new “ebeam_v1.2” folder in “Design kits”.
-  - To use the E-beam elements, simply drag and drop the elements into the schematic editor.
+   - Open the INTERCONNECT program, and find the “Element Library” window.
+   - Right-click on the “Design kits” folder (at the bottom of the “Elements”) and select “Install”.
+   - Select the E-beam CML file for the “Compact Model Library Package” (the CML file from the ZIP archive provided here)
+   - Set the “Destination Folder” (any folder on your computer), and then click “OK”.
+   - Now the elements should be available in a new “ebeam_v1.2” folder in “Design kits”.
+   - To use the E-beam elements, simply drag and drop the elements into the schematic editor.
  - More details on installation instructions and the CML models are provided in the PDF file "ebeam_Lumerical_CML_User_Guide_xxx.pdf". More info on CMLs can be found on <a href="https://kb.lumerical.com/en/pic_cml.html">Lumerical's CML page</a> and <a href="https://kb.lumerical.com/en/ref_install_compact_model_library.html">Lumerical's CML installation page</a>.  For more information about how to use INTERCONNECT, please visit the <a href="https://kb.lumerical.com/en/index.html">Lumerical Knowledge Base</a>.
 
 ## Installation videos for KLayout:

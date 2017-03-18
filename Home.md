@@ -5,6 +5,7 @@ Welcome to the SiEPIC_EBeam_PDK wiki!
 ## For users:
 
 * [[PDK installation in KLayout and Lumerical INTERCONNECT|Installation-instructions]]
+* [[KLayout hotkeys|KLayout-hotkeys-(keybindings)]]
 * [[Component Library description|Component-Library-description]]
 * [[Fabrication via Electron Beam Lithography|Fabrication-via-Electron-Beam-Lithography]]
 

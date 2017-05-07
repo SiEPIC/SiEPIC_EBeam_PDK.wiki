@@ -7,6 +7,8 @@ or the latest <a href="https://github.com/lukasc-ubc/SiEPIC_EBeam_PDK/archive/ma
 
 ## Installation instructions:
 
+Installation consists of two parts: a) installing the PDK within KLayout, b) installing the PDK within Lumerical INTERCONNECT. Finally, test the installation and integration.
+
 ### Installation instructions – for KLayout:
  - Make sure you have <a href="http://www.klayout.de/build.html">KLayout version 0.24.3 or higher</a> installed.  Check that it runs.
  - Unzip the PDK.
@@ -40,6 +42,8 @@ or the latest <a href="https://github.com/lukasc-ubc/SiEPIC_EBeam_PDK/archive/ma
    - Similar for GSiP components.
    - Make sure to **exit** INTERCONNECT so that the Library definitions are saved to the configuration file.
  - (optional) More info on CMLs can be found on <a href="https://kb.lumerical.com/en/pic_cml.html">Lumerical's CML page</a> and <a href="https://kb.lumerical.com/en/ref_install_compact_model_library.html">Lumerical's CML installation page</a>.  For more information about how to use INTERCONNECT, please visit the <a href="https://kb.lumerical.com/en/index.html">Lumerical Knowledge Base</a>.
+
+### Installation instructions – verify the KLayout + INTERCONNECT integration:
 
 To test the KLayout + INTERCONNECT integration:
  - open KLayout, and load the layout "Examples/RingResonator.gds"

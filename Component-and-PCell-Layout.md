@@ -5,6 +5,14 @@
 Here is an example component with all the necessary DevRec and PinRec marking shapes and text labels.  These are necessary to enable the circuit verification and netlist extraction for simulations.
 ![Example component with DevRec and PinRec marking shapes](https://s3.amazonaws.com/edx-course-phot1x-chrostowski/SiEPIC_EBeam_PDK/Component_Rec1.png)
 
+### Purpose of DevRec, PinRec:
+
+The purposes of the DevRec and PinRec layers are to: 
+
+1) enable interactive waveguide routing.  Components and pins are recognized via geometries contained within a DevRec polygon. A database is created by scanning the GDS and making a list of all components that can be routed to.
+
+2) enable Lumerical INTERCONNECT circuit simulations.  DevRec defines the extent of the photonic component.  For example, a YBranch has 3 optical input/outputs (defined via the PinRec), and is surrounded by DevRec.  In Lumerical FDTD simulations, we can convert the DevRec into a simulation boundary condition (e.g., PML) and generate S-Parameters by placing the simulation Ports (PinRec) layers just slightly inside the DevRec/PML box.
+
 ### Steps to create a component:
 
 1. Shapes to be fabricated, drawn on silicon layer

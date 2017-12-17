@@ -27,7 +27,8 @@ The purposes of the DevRec and PinRec layers are to:
 ![Text description for this component](https://s3.amazonaws.com/edx-course-phot1x-chrostowski/SiEPIC_EBeam_PDK/Component_Rec4.png)
 
 4. OPTICAL PINS - Pin Recognition layer - PinRec. We need two shapes:
- * A Path shape (only) identifying the pin. The waveguide will be snapped along the path, and at the mid-point. Do not use a Polygon or a Box for this.  The Path is necessary since a) it provides information on the direction the waveguide must go, b) it makes it very easy to detect offset pin-to-waveguide connections and width mismatches.  The Path is used to identify it as an optical pin.
+ * A Path shape (only) identifying the pin. The waveguide will be snapped along the path, and at the mid-point. Do not use a Polygon or a Box for this.  The Path is necessary since a) it provides information on the direction the waveguide must go, b) it makes it very easy to detect offset pin-to-waveguide connections and width mismatches.  The Path is used to identify it as an optical pin.  
+   * The pin directions in all components must be consistent so that we can identify which pins can cannot to with other ones. By convention, we define that the path indicates which way the signal is LEAVING the component (path starts with the point inside the DevRec, then the point outside).
  * A Text shape, with the name of the pin.  It must be located exactly in the mid-point of the Path shape.  The pins are exported in the netlist by alphabetical order.  Typically numbered left to right, top to bottom.  The pin order must match in the Lumerical Compact Model Library (CML).
 ![Pin Recognition layer - PinRec](https://s3.amazonaws.com/edx-course-phot1x-chrostowski/SiEPIC_EBeam_PDK/Component_Rec5.png)
 ![Pin Recognition layer - PinRec](https://s3.amazonaws.com/edx-course-phot1x-chrostowski/SiEPIC_EBeam_PDK/Component_Rec6.png)

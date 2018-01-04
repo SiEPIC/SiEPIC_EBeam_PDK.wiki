@@ -1,17 +1,19 @@
 ## Download:
 
-Download the latest release: 
-<a href="https://github.com/lukasc-ubc/SiEPIC_EBeam_PDK/releases">Source code (zip) of the SiEPIC_EBeam_PDK</a>
+Download the latest release of the EBeam PDK: 
+<a href="https://github.com/lukasc-ubc/SiEPIC_EBeam_PDK/releases/latest">Source code latest release (zip) of the SiEPIC_EBeam_PDK</a>, or the latest <a href="https://github.com/lukasc-ubc/SiEPIC_EBeam_PDK/archive/master.zip">development version (master)</a>.
 
-or the latest <a href="https://github.com/lukasc-ubc/SiEPIC_EBeam_PDK/archive/master.zip">development version</a>.
+Download the latest release of SiEPIC-Tools: 
+<a href="https://github.com/lukasc-ubc/SiEPIC-Tools/releases/latest">Source code latest release (zip)</a>, or the latest <a href="https://github.com/lukasc-ubc/SiEPIC-Tools/archive/master.zip">development version (master)</a>.
+
 
 ## Installation instructions:
 
-Installation consists of two parts: a) installing the PDK within KLayout, b) installing the PDK within Lumerical INTERCONNECT. Finally, test the installation and integration.
+Installation consists of two parts: a) installing the SiEPIC-Tools and EBeam-PDK within KLayout, b) installing the PDK within Lumerical INTERCONNECT. Finally, test the installation and integration.
 
 ### Installation instructions – for KLayout:
- - Make sure you have <a href="http://www.klayout.de/build.html">KLayout version 0.24.3 or higher</a> installed.  Check that it runs.
- - Unzip the PDK.
+ - Make sure you have <a href="http://www.klayout.de/build.html">KLayout version 0.24.10 or higher</a> installed.  Check that it runs.
+ - Unzip the installation ZIP files
  - Copy the files from the klayout_dot_config folder (from the zip file) into your KLayout configuration folder: 
    - On Linux and OSX, this is $HOME/.klayout
    - On OSX, open the program Terminal.App.  Assuming you downloaded the master.zip, type in: cp -r $HOME/Downloads/SiEPIC_EBeam_PDK-master/klayout_dot_config/* $HOME/.klayout/
@@ -24,20 +26,20 @@ Installation consists of two parts: a) installing the PDK within KLayout, b) ins
  - File – Setup (Windows) or KLayout – Preferences (OSX)
    - Application – Editing Mode. turn on “Use editing mode by default”
    - Ok
- - Menu SiEPIC – SiEPIC configure shortcut keys  (configures the shortcut keys as per other popular layout tools). Check the message at the bottom of the screen which confirms if it was successful.
+ - Menu SiEPIC – SiEPIC initialization  (configures the shortcut keys as per other popular layout tools). Check the message at the bottom of the screen which confirms if it was successful.
  - Quit and restart KLayout
 
 ### Installation instructions – for Lumerical INTERCONNECT:
- - To take advantage of the circuit simulations from layout capability, you need <a href=https://www.lumerical.com/tcad-products/interconnect/>Lumerical INTERCONNECT</a> (version v5.5.758 2016-02-02 or later) and then need to install the Compact Model Libraries (CML) provided here.
+ - To take advantage of the circuit simulations from layout capability, you need <a href=https://www.lumerical.com/tcad-products/interconnect/>Lumerical INTERCONNECT</a> (version R2018a or later) and then need to install the Compact Model Libraries (CML) provided here.
  - There are two libraries: 
-   - a) ebeam_v1.2_YYYY_MM_DD.cml (Electron Beam Lithography technology library), 
+   - a) ebeam_YYYY_MM_DD.cml (Electron Beam Lithography technology library), 
    - b) GSiP_YYYY_MM_DD.cml (Generic Silicon Photonics technology library).
- - Install the latest version of the CML libraries found in the folder "Lumerical_EBeam_CML":
+ - Install the latest version of the CML libraries found in the folder "klayout_dot_config/tech/EBeam/":
    - Open the INTERCONNECT program, and find the “Element Library” window.
    - Right-click on the “Design kits” folder (at the bottom of the “Elements”) and select “Install”.
    - Select the E-beam CML file for the “Compact Model Library Package” (the CML file from the ZIP archive provided here)
    - Set the “Destination Folder” (any folder on your computer), and then click “OK”.
-   - Now the elements should be available in a new “ebeam_v1.2” folder in “Design kits”.
+   - Now the elements should be available in a new “ebeam_v” folder in “Design kits”.
    - To use the E-beam elements, simply drag and drop the elements into the schematic editor.
    - Similar for GSiP components.
    - Make sure to **exit** INTERCONNECT so that the Library definitions are saved to the configuration file.

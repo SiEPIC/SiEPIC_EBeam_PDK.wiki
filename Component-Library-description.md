@@ -206,7 +206,7 @@ List of components:
 ## Waveguide Bragg Grating
 * CML model: **ebeam_bragg_te1550**
 * Description: Uniform waveguide Bragg gratings, 1st order, TE polarization.  This design provides a simple method of varying the grating strength (kappa).  This allows for apodization.
-* Performance: <ul><li>Kappa ranging from ~0 to 140,000 m-1, for a fixed ∆W = 50 nm, with misalignment technique</li><li> Measured with air cladding; expect reduced kappa with oxide cladding.</li></ul>
+* Performance: <ul><li>Kappa ranging from ~0 to 140,000 m-1, for a fixed ∆W = 50 nm, with misalignment technique</li><li> Measured with oxide cladding.</li></ul>
 * Design tools & methodology: <ul><li>Hand-drawn layout (kLayout)</li><li> Post-fabrication modeling using Eigenmode (Lumerical MODE Solutions) 3D-FDTD (Lumerical FDTD Solutions)</li></ul>
 * Number of fabrication iterations (separate runs) to get to published results: 1
 * Number of variations fabricated: 10
@@ -225,6 +225,8 @@ http://dx.doi.org/10.1364/OL.39.005519
 </figure></td>
   </tr>
 </table></div>
+![bragg-kappa](https://user-images.githubusercontent.com/15843200/34660633-aec40818-f3f8-11e7-9211-cb6e80f0dde4.png)
+![bragg-wavelength](https://user-images.githubusercontent.com/15843200/34660636-b0bdd054-f3f8-11e7-90a1-e99b010a1ad1.png)
 
 
 

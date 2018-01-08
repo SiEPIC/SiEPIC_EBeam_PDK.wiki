@@ -205,18 +205,18 @@ List of components:
 
 ## Waveguide Bragg Grating
 * CML model: **ebeam_bragg_te1550**
-* Description: Uniform waveguide Bragg gratings, 1st order, TE polarization.  This design provides a simple method of varying the grating strength (kappa).  This allows for apodization.
-* Performance: <ul><li>Kappa ranging from ~0 to 140,000 m-1, for a fixed ∆W = 50 nm, with misalignment technique</li><li> Measured with oxide cladding.</li></ul>
+* Description: Uniform waveguide Bragg gratings, 1st order, TE polarization.  This design provides a simple method of varying the grating strength (kappa) by changing the corrugation width (0 to 150 nm) and/or grating misalignment. The gratings can be either rectangular or sinusoidal (sinusoidal have more predictable performance).
+* Grating misalignment: <ul><li>Kappa ranging from ~0 to 140,000 m-1, for a fixed ∆W = 50 nm, with misalignment technique</li><li> Measured with oxide cladding.</li></ul>
 * Design tools & methodology: <ul><li>Hand-drawn layout (kLayout)</li><li> Post-fabrication modeling using Eigenmode (Lumerical MODE Solutions) 3D-FDTD (Lumerical FDTD Solutions)</li></ul>
 * Number of fabrication iterations (separate runs) to get to published results: 1
 * Number of variations fabricated: 10
 * Reference: Xu Wang, et al., "Precise control of the coupling coefficient through destructive interference in silicon waveguide Bragg gratings", Optics Letters, vol. 39, issue 19, pp. 5519-5522, 10/2014
 http://dx.doi.org/10.1364/OL.39.005519
 * Measurement data from 2017/11 fabrication run by Applied Nanotools: https://github.com/lukasc-ubc/edX-Phot1x/tree/master/2017_Bragg_grating
-[bragg-kappa](https://user-images.githubusercontent.com/15843200/34660633-aec40818-f3f8-11e7-9211-cb6e80f0dde4.png)
-[bragg-wavelength](https://user-images.githubusercontent.com/15843200/34660636-b0bdd054-f3f8-11e7-90a1-e99b010a1ad1.png)
 
+![Bragg kappa](https://user-images.githubusercontent.com/15843200/34660633-aec40818-f3f8-11e7-9211-cb6e80f0dde4.png)
 
+![Bragg wavelength](https://user-images.githubusercontent.com/15843200/34660636-b0bdd054-f3f8-11e7-90a1-e99b010a1ad1.png)
 
 ## Disconnected waveguides
 

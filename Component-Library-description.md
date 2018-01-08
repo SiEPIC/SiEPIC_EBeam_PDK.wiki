@@ -212,21 +212,9 @@ List of components:
 * Number of variations fabricated: 10
 * Reference: Xu Wang, et al., "Precise control of the coupling coefficient through destructive interference in silicon waveguide Bragg gratings", Optics Letters, vol. 39, issue 19, pp. 5519-5522, 10/2014
 http://dx.doi.org/10.1364/OL.39.005519
-<div class="tg-wrap"><table>
-  <tr>
-    <th colspan="3"></th>
-  </tr>
-  <tr>
-    <td> <figure>
-  <img src="https://i.imgsafe.org/3f1430d.png" alt="1" width ="300"  ><br>
-</figure></td>
-    <td><figure>
-  <img src="https://i.imgsafe.org/4042553.png" alt="2" width = "300" ><br>
-</figure></td>
-  </tr>
-</table></div>
-![bragg-kappa](https://user-images.githubusercontent.com/15843200/34660633-aec40818-f3f8-11e7-9211-cb6e80f0dde4.png)
-![bragg-wavelength](https://user-images.githubusercontent.com/15843200/34660636-b0bdd054-f3f8-11e7-90a1-e99b010a1ad1.png)
+* Measurement data from 2017/11 fabrication run by Applied Nanotools: https://github.com/lukasc-ubc/edX-Phot1x/tree/master/2017_Bragg_grating
+[bragg-kappa](https://user-images.githubusercontent.com/15843200/34660633-aec40818-f3f8-11e7-9211-cb6e80f0dde4.png)
+[bragg-wavelength](https://user-images.githubusercontent.com/15843200/34660636-b0bdd054-f3f8-11e7-90a1-e99b010a1ad1.png)
 
 
 

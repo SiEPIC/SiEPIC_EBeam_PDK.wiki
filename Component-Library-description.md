@@ -2,6 +2,16 @@
 
 List of components:
 * [Waveguides](#waveguides)
+* [Grating Couplers](#grating-couplers)
+* [Y-Branch](#y-branch)
+* [Broadband Directional Coupler](#broadband-directional-coupler)
+* [Adiabatic Coupler](#adiabatic-coupler)
+* [Waveguide Bragg Grating](#waveguide-bragg-grating)
+* [Disconnected waveguides](#disconnected-waveguides)
+* [Waveguide termination](#waveguide-termination)
+
+* [Grating-assisted contra-directional couplers](#grating-assisted-contra-directional-couplers)
+
 
 ## Waveguides
 
@@ -134,7 +144,8 @@ List of components:
 
 
 
-## Y Branch - 3 dB splitter
+## Y-Branch
+
 * CML model: **ebeam_y_1550**
 * Description: 50/50% splitter. Useful for splitting light, Mach-Zehner Interferometers, etc.  The layout parameters for the device were taken from the journal paper below, and implemented in EBeam lithography.
 * Performance: Excess loss <1 dB.
@@ -156,7 +167,8 @@ List of components:
 </table></div>
 
 
-## Broadband Directional Coupler, 3-dB
+## Broadband Directional Coupler
+
 * CML model: **ebeam_bdc_te1550** and **ebeam_bdc_tm1550**
 * Description: 50/50% broadband directional 3-dB couplers. Two 3-dB couplers can be used to make an unbalanced Mach-Zehnder Interferometer (MZI), showing a large extinction ratio.  The advantage of this device compared to the Y-Branch is that it has 2x2 ports, thus the MZI has two outputs; compared to the directional coupler, it is less wavelength sensitive.
 * Performance: <ul><li>TE polarization operation</li>
@@ -165,8 +177,7 @@ List of components:
 * Reference: Zeqin Lu, Han Yun, Yun Wang, Zhitian Chen, Fan Zhang, Nicolas A. F. Jaeger, Lukas Chrostowski, "Broadband silicon photonic directional coupler using asymmetric-waveguide based phase control", Opt. Express, vol. 23, issue 3: OSA, pp. 3795--3808, 02/2015, http://www.opticsexpress.org/abstract.cfm?URI=oe-23-3-3795
 * more details: https://github.com/lukasc-ubc/SiEPIC_EBeam_PDK/tree/master/Documentation/Broadband_DC
 
-
-## 2×2 Adiabatic 3-dB Coupler
+## Adiabatic Coupler
 * CML model: **ebeam_adiabatic_te1550** and **ebeam_adiabatic_tm1550**
 * Description: 50/50% 2×2 broadband adiabatic 3-dB couplers/splitters. Two 3-dB couplers can be used to make an unbalanced Mach-Zehnder Interferometer (MZI), showing a large extinction ratio.  The advantage of this device compared to the Y-Branch is that it has 2x2 ports, thus the MZI has two outputs; compared to the directional coupler, it is less wavelength sensitive.
 * Performance: <ul><li>TE or TM polarization operation</li>
@@ -216,6 +227,7 @@ http://dx.doi.org/10.1364/OL.39.005519
 </table></div>
 
 
+
 ## Disconnected waveguides
 
 * CML model: **ebeam_disconnected_te1550** and **ebeam_disconnected_tm1550**
@@ -223,6 +235,7 @@ http://dx.doi.org/10.1364/OL.39.005519
 
 This model is automatically used to simulate what happens when a component's pins are not terminated (see ebeam_terminator_te1550) or otherwise connected.
 INTERCONNECT assumes that there is no reflection from disconnected ports; the assumption is that there is a perfect matching between the component and whatever is outside (perfectly absorbing).  This isn't physically correct. In order to account for the reflections from disconnected ports, the SiEPIC PDK in KLayout automatically adds this component to every disconnected port found in the layout. 
+
 
 ## Waveguide termination
 
@@ -232,6 +245,7 @@ INTERCONNECT assumes that there is no reflection from disconnected ports; the as
 # Other components, without an INTERCONNECT Compact model, and not embedded in the KLayout SiEPIC-EBeam-PDK.
 
 These components can be found in the following folder: [Dropbox](https://www.dropbox.com/sh/1z4h72a4ngotvx6/AACsg9EHvPbl5Nyto63MPEmda?dl=0)
+
 
 ## Grating-assisted contra-directional couplers
 
@@ -253,6 +267,7 @@ These components can be found in the following folder: [Dropbox](https://www.dro
 </figure></td>
   </tr>
 </table></div>
+
 
 ## Ring Resonator
 * Description: Ring resonator. Useful for filters, sensors, etc.  Also useful to extract fabrication non-uniformity

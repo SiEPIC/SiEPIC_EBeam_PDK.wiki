@@ -1,5 +1,8 @@
 # Component Library description
 
+List of components:
+* [Waveguides](#waveguides)
+
 ## Waveguides
 
 * CML model: **ebeam_wg_integral_1550**

@@ -1,5 +1,3 @@
-# Component and PCell Layout
-
 ## DevRec, PinRec
 
 Here is an example component with all the necessary DevRec and PinRec marking shapes and text labels.  These are necessary to enable the circuit verification and netlist extraction for simulations.

@@ -1,3 +1,47 @@
+# SiEPIC-EBeam-PDK Installation
+
+## Using the KLayout 0.25 Package Manager
+
+The Tools are distributed using KLayout's Package Manager, which was introduced in version 0.25. 
+
+#### Install KLayout version 0.25 or greater
+
+* http://www.klayout.de/build.html (Windows, Linux)
+	
+There is a beta version of 0.25.1 (minor bug fixes from 0.25):
+	
+  * [OSX High Sierra](https://www.dropbox.com/s/yml811tqclhx7a7/klayout-0.25.1-macOS-HighSierra-1-Qt593mp.dmg?dl=1)
+		
+  * [OSX Yosemite](https://www.dropbox.com/s/ee6qm3f0bn5ub7o/klayout-0.25.1-MacOSX-Yosemite-1-Qt593mp.dmg?dl=1)
+
+  * [Windows 64 bit](https://drive.google.com/open?id=1o7e7MA6AoLjTDAMLN7m7H4GFBhGnwX-r)
+	
+  * [Windows 64 bit (rar)](https://drive.google.com/file/d/1cwCm0PT25uiLvorI7-nufvDfOhuRHZvh/view?usp=sharing)
+	
+	
+#### Open KLayout, then menu item Tools | Manage Packages
+
+
+* Install the **'SiEPIC-Tools'** package
+
+* Install the **'SiEPIC-EBeam-PDK'** package
+
+* [Windows only:] Install the **'Windows_Python_Packages_for_KLayout'** package: this includes some packages that are missing in the Python distribution included in KLayout, such as numpy (math package), which is useful for making complex PCells and required for integration with Lumerical INTERCONNECT and FDTD Solutions tools.
+
+* Restart KLayout
+
+* You should see a new menu item, "SiEPIC" with the version number
+
+* Check back periodically in the Package Manager for updates
+
+
+
+---------
+---------
+---------
+
+# Old instructions
+
 ## Download:
 
 Download the latest release of the EBeam PDK: 

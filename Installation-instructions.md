@@ -1,10 +1,8 @@
 # SiEPIC-EBeam-PDK Installation
 
-## Using the KLayout 0.25 Package Manager
+There are three parts: 1) installation of KLayout, 2) installation of SiEPIC-EBeam-PDK + SiEPIC-Tools, and 3) installation of the SiEPIC-EBeam compact model library in Lumerical Interconnect.
 
-The Tools are distributed using KLayout's Package Manager, which was introduced in version 0.25. 
-
-#### Install KLayout version 0.25 or greater
+## Install KLayout; version 0.25 or greater
 
 * http://www.klayout.de/build.html (Windows, Linux)
 	
@@ -17,10 +15,12 @@ There is a beta version of 0.25.1 (minor bug fixes from 0.25):
   * [Windows 64 bit](https://drive.google.com/open?id=1o7e7MA6AoLjTDAMLN7m7H4GFBhGnwX-r)
 	
   * [Windows 64 bit (rar)](https://drive.google.com/file/d/1cwCm0PT25uiLvorI7-nufvDfOhuRHZvh/view?usp=sharing)
-	
-	
-#### Open KLayout, then menu item Tools | Manage Packages
 
+## Install SiEPIC-EBeam-PDK + SiEPIC-Tools
+
+The Tools are distributed using KLayout's Package Manager, which was introduced in version 0.25. 
+
+Open KLayout, then menu item Tools | Manage Packages
 
 * Install the **'SiEPIC-Tools'** package
 
@@ -34,6 +34,15 @@ There is a beta version of 0.25.1 (minor bug fixes from 0.25):
 
 * Check back periodically in the Package Manager for updates
 
+## Installation instructions – SiPIC-EBeam compact model library in Lumerical INTERCONNECT:
+
+* Create a new layout (File | New), and choose EBeam as the technology, top cell = test.
+
+* then menu item, SiEPIC | Simulation | Setup Lumerical INTERCONNECT Compact Model Library
+
+* INTERCONNECT should open, and you should get a confirmation that the library is loaded
+
+* Close INTERCONNECT so that the library information is saved.
 
 
 ---------

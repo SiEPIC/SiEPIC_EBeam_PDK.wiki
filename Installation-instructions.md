@@ -4,7 +4,7 @@ There are three parts: 1) installation of KLayout, 2) installation of SiEPIC-Too
 
 ## Install KLayout; version 0.25 or greater
 
-* http://www.klayout.de/build.html (Windows, Linux)
+* http://www.klayout.de/build.html (Windows, Linux, MacOS)
 
 ## Install SiEPIC-Tools + SiEPIC-EBeam-PDK
 

@@ -1,26 +1,18 @@
 # SiEPIC-EBeam-PDK Installation
 
-There are three parts: 1) installation of KLayout, 2) installation of SiEPIC-EBeam-PDK + SiEPIC-Tools, and 3) installation of the SiEPIC-EBeam compact model library in Lumerical Interconnect.
+There are three parts: 1) installation of KLayout, 2) installation of SiEPIC-Tools + SiEPIC-EBeam-PDK, and 3) installation of the SiEPIC-EBeam compact model library in Lumerical Interconnect.
 
 ## Install KLayout; version 0.25 or greater
 
 * http://www.klayout.de/build.html (Windows, Linux)
-	
-There is a beta version of 0.25.1 (minor bug fixes from 0.25):
-	
-  * [OSX High Sierra](https://www.dropbox.com/s/yml811tqclhx7a7/klayout-0.25.1-macOS-HighSierra-1-Qt593mp.dmg?dl=1)
-		
-  * [Windows 64 bit](https://drive.google.com/open?id=1o7e7MA6AoLjTDAMLN7m7H4GFBhGnwX-r)
-	
-  * [Windows 64 bit (rar)](https://drive.google.com/file/d/1cwCm0PT25uiLvorI7-nufvDfOhuRHZvh/view?usp=sharing)
 
-## Install SiEPIC-EBeam-PDK + SiEPIC-Tools
+## Install SiEPIC-Tools + SiEPIC-EBeam-PDK
 
 The Tools are distributed using KLayout's Package Manager, which was introduced in version 0.25. 
 
 Open KLayout, then menu item Tools | Manage Packages
 
-* Install the **'SiEPIC-Tools'** package
+* Install the **'SiEPIC-Tools'** package (install this one first)
 
 * Install the **'SiEPIC-EBeam-PDK'** package
 

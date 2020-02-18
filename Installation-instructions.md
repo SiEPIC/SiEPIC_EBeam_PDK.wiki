@@ -2,13 +2,13 @@
 
 There are three parts: 1) installation of KLayout, 2) installation of SiEPIC-Tools + SiEPIC-EBeam-PDK, and 3) installation of the SiEPIC-EBeam compact model library in Lumerical Interconnect.
 
-## Install KLayout: version 0.25 or greater (< 0.26 for Mac OSX)
+## Install KLayout: version 0.25 or greater
 
 * http://www.klayout.de/build.html (Windows, Linux, MacOS)
 
 ## Install SiEPIC-Tools + SiEPIC-EBeam-PDK
 
-The Tools are distributed using KLayout's Package Manager, which was introduced in version 0.25. 
+The Tools are distributed using KLayout's Package Manager. 
 
 Open KLayout, then menu item Tools | Manage Packages
 
@@ -25,6 +25,8 @@ Open KLayout, then menu item Tools | Manage Packages
 * Check back periodically in the Package Manager for updates
 
 ## Installation instructions – SiPIC-EBeam compact model library in Lumerical INTERCONNECT:
+
+* You need Lumerical INTERCONNECT installed, and you need a license feature called "INTERCONNECT and Automation API" available.
 
 * Create a new layout (File | New), and choose EBeam as the technology, top cell = test.
 

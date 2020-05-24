@@ -30,7 +30,7 @@ Open KLayout, then menu item Tools | Manage Packages
 
 * Create a new layout (File | New), and choose EBeam as the technology, top cell = test.
 
-* then menu item, SiEPIC | Simulation | Setup Lumerical INTERCONNECT Compact Model Library
+* then menu item, SiEPIC | Simulation, Circuits | Setup Lumerical INTERCONNECT Compact Model Library
 
 * INTERCONNECT should open, and you should get a confirmation that the library is loaded
 

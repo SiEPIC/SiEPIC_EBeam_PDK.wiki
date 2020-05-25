@@ -36,3 +36,9 @@ Open KLayout, then menu item Tools | Manage Packages
 
 * Close INTERCONNECT so that the library information is saved.
 
+## Installation instructions – Manual installation of live repository (for developers):
+* This method allows you to fetch the latest (non-deployed) version of the package by fetching it directory from the repository.
+
+* [Create symbolic links of SiEPIC-Tools and SiEPIC_EBeam_PDK.](https://www.youtube.com/watch?v=Y5a9kZVgZns)
+** example above is for the manual installation of SiEPIC-Tools package, you must repeat the same process for installing any other SiEPIC package (e.g., SiEPIC_EBeam_PDK) by creating a symbolic link to the klayout_dot_config file in the repository.
+

@@ -262,6 +262,8 @@ These components can be found in the following folder: [Dropbox](https://www.dro
 * Description: bragg grating that produces selective wavelength filtering.
 * Status: Beta; still under development, test devices have not been measured, use with discretion
 * Reference paper: M. J. Strain et al, "Multi-wavelength filters in silicon using superposition sidewall Bragg grating devices," Optics Letters, vol. 39, (2), pp. 413, 2014.
+* PCell Variable description:
+
 
 ## Ring Resonator
 * Description: Ring resonator. Useful for filters, sensors, etc.  Also useful to extract fabrication non-uniformity

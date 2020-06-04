@@ -262,7 +262,7 @@ These components can be found in the following folder: [Dropbox](https://www.dro
 * Description: bragg grating that produces selective wavelength filtering.
 * Status: Beta; still under development, test devices have not been measured, use with discretion
 * Reference paper: M. J. Strain et al, "Multi-wavelength filters in silicon using superposition sidewall Bragg grating devices," Optics Letters, vol. 39, (2), pp. 413, 2014.
-* PCell Variable description: <ul><li> Number of bits (N): number of bits inside 'identity' </li>
+* PCell Variable description: <ul><li> Number of bits (N): number of bits inside 'identity' </li><li> Identity (binary size N): '1' is filtered wavelength, '0' is unfiltered </li><li> start period: the defined period of the left most bit </li><li> stop period: the defined period of the right most bit </li><li> corrugations widths: the corrugation widths of each individual 'identity', separated by comma </li><li> length (microns): length of the bragg device. Define 'length' instead of 'number of period', but 'number period' can be estimated as length/(stop period)</li><li> sum format (1, 2, or 3): </li></ul>
 
 
 ## Ring Resonator

@@ -2,7 +2,7 @@
 
 There are three parts: 1) installation of KLayout, 2) installation of SiEPIC-Tools + SiEPIC-EBeam-PDK, and 3) installation of the SiEPIC-EBeam compact model library in Lumerical Interconnect.
 
-## Install KLayout: version 0.26 or 0.27.1 or greater
+## Install KLayout: version 0.27.5 or greater
 
 * http://www.klayout.de/build.html (Windows, Linux, MacOS)
 

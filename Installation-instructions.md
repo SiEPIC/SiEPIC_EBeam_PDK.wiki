@@ -2,11 +2,11 @@
 
 There are three parts: 1) installation of KLayout, 2) installation of SiEPIC-Tools + SiEPIC-EBeam-PDK, and 3) installation of the SiEPIC-EBeam compact model library in Lumerical Interconnect.
 
-## Install KLayout: version 0.27.5 or greater
+## Part 1 - Install KLayout: version 0.27.5 or greater
 
 * http://www.klayout.de/build.html (Windows, Linux, MacOS)
 
-## Install SiEPIC-Tools + SiEPIC-EBeam-PDK using KLayout's Package Manager 
+## Part 2 - Install SiEPIC-Tools + SiEPIC-EBeam-PDK using KLayout's Package Manager 
 
 Open KLayout, then menu item Tools | Manage Packages
 
@@ -24,7 +24,7 @@ Open KLayout, then menu item Tools | Manage Packages
 
 * Check back periodically in the Package Manager for updates
 
-## Installation instructions – SiPIC-EBeam compact model library in Lumerical INTERCONNECT:
+## Part 3 - Install the SiPIC-EBeam Compact Model Library (CML) in Lumerical INTERCONNECT via KLayout
 
 * You need Lumerical INTERCONNECT installed, and you need a license feature called "INTERCONNECT and Automation API" available.
 
@@ -36,8 +36,9 @@ Open KLayout, then menu item Tools | Manage Packages
 
 * Close INTERCONNECT so that the library information is saved.
 
+# Alternative installation instructions:
 
-## Install SiEPIC-EBeam-PDK using GitHub
+## Part 2 - Install SiEPIC-EBeam-PDK using GitHub
 
 * This method allows you to fetch the latest version of the package by fetching it directory from the repository.  This alternate installation method downloads the files from GitHub, and makes them available to KLayout either by telling KLayout where to find them, or by creating symbolic links from your local GitHub folder to the KLayout folder.
 
@@ -63,3 +64,10 @@ Open KLayout, then menu item Tools | Manage Packages
 * [Create symbolic links of SiEPIC-Tools and SiEPIC_EBeam_PDK.](https://www.youtube.com/watch?v=Y5a9kZVgZns)
 ** example above is for the manual installation of SiEPIC-Tools package, you must repeat the same process for installing any other SiEPIC package (e.g., SiEPIC_EBeam_PDK) by creating a symbolic link to the klayout_dot_config file in the repository.
 
+
+## Part 3 - Install the SiPIC-EBeam Compact Model Library (CML) in Lumerical INTERCONNECT manually:
+* Open Lumerical INTERCONNECT
+* Open the window "Element Library"
+* Scroll down to "Design Kits", and right-click, then "Install"
+* Compact Model Library Package: find the EBeam_vxxxx.CML file in the PDK, located in the "tech/EBeam" folder.
+* Destination Folder: can be anywhere on your computer.

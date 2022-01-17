@@ -6,15 +6,15 @@ There are three parts: 1) installation of KLayout, 2) installation of SiEPIC-Too
 
 * http://www.klayout.de/build.html (Windows, Linux, MacOS)
 
-## Install SiEPIC-Tools + SiEPIC-EBeam-PDK
-
-The Tools are distributed using KLayout's Package Manager. 
+## Install SiEPIC-Tools + SiEPIC-EBeam-PDK using KLayout's Package Manager 
 
 Open KLayout, then menu item Tools | Manage Packages
 
 * Install the **'SiEPIC-Tools'** package (install this one first)
 
 * Install the **'SiEPIC-EBeam-PDK'** package
+
+** Note: If you receive an error "Error downloading file", please report it to the [KLayout developer](https://github.com/KLayout/klayout/issues/973), and install the package using GitHub (instructions below). 
 
 * [Windows only:] Install the **'Windows_Python_Packages_for_KLayout'** package: this includes some packages that are missing in the Python distribution included in KLayout, such as numpy (math package), which is useful for making complex PCells and required for integration with Lumerical INTERCONNECT and FDTD Solutions tools.
 
@@ -36,9 +36,30 @@ Open KLayout, then menu item Tools | Manage Packages
 
 * Close INTERCONNECT so that the library information is saved.
 
-## Installation instructions – Manual installation of live repository (for developers):
-* This method allows you to fetch the latest (non-deployed) version of the package by fetching it directory from the repository.
 
+## Install SiEPIC-EBeam-PDK using GitHub
+
+* This method allows you to fetch the latest version of the package by fetching it directory from the repository.  This alternate installation method downloads the files from GitHub, and makes them available to KLayout either by telling KLayout where to find them, or by creating symbolic links from your local GitHub folder to the KLayout folder.
+
+* Install GitHub Desktop https://desktop.github.com/ (for Windows and Mac OSX users; Linux users need to use git)
+* Install this repo using GitHub Desktop: click on the green button Code > Open in GitHub Desktop
+
+### Install SiEPIC-EBeam-PDK using GitHub and KLayout > Add Technology
+
+* Start KLayout
+* Menu Tools > Manage Technologies
+* In the window on the left (Technologies), right click, then Import Technology
+* Navigate to your GitHub folder and select GitHub / SiEPIC_EBeam_PDK / klayout_dot_config / tech / EBeam / EBeam.lyt. 
+* Create a new layout, menu File > New Layout, Technology = EBeam
+
+#### PDK Updates via GitHub
+* Subscribe to PDK updates by clicking on the Watch buttom at the top
+* To update the PDK, open GitHub Desktop, and click on "Pull Origin"
+* Restart KLayout
+
+### Install SiEPIC-EBeam-PDK using GitHub and symbolic links
+
+* You can use the [symbolic_links.bat](https://github.com/SiEPIC/SiEPIC_EBeam_PDK/tree/master/Developers) (for Windows) or [symbolic_links.sh](https://github.com/SiEPIC/SiEPIC_EBeam_PDK/tree/master/Developers) (for Mac OSX) installation scripts to complete this step
 * [Create symbolic links of SiEPIC-Tools and SiEPIC_EBeam_PDK.](https://www.youtube.com/watch?v=Y5a9kZVgZns)
 ** example above is for the manual installation of SiEPIC-Tools package, you must repeat the same process for installing any other SiEPIC package (e.g., SiEPIC_EBeam_PDK) by creating a symbolic link to the klayout_dot_config file in the repository.
 

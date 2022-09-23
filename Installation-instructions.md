@@ -34,9 +34,25 @@ Open KLayout, then menu item Tools | Manage Packages
 
 * INTERCONNECT should open, and you should get a confirmation that the library is loaded
 
-* Close INTERCONNECT so that the library information is saved.
+* The EBeam CML uses variables and expression for Monte Carlo simulations. The variables are only defined when KLayout calls INTERCONNECT to run the simulations.  The new version of INTERCONNECT checks for undefined variables. When creating simulations in INTERCONNECT alone, there may be errors preventing the simulation (e.g. Unable to evaluate expression '%MC_uniformity_width%').  The solution is to disable expression checking, which can be done by turning off the "Validate expressions prior to running simulation" in the Options window.  Or, type in "expressioncheckoff;" in the Script Prompt window.
 
-# Alternative installation instructions:
+![image002](https://user-images.githubusercontent.com/15843200/192064889-36b4463b-5a31-403c-9ce3-d85f5ed8acef.png)
+
+* Close INTERCONNECT so that the library information and settings are saved.
+
+# Alternative installation instructions for Part 3:
+
+## Part 3 - Install the SiPIC-EBeam Compact Model Library (CML) in Lumerical INTERCONNECT manually:
+* Open Lumerical INTERCONNECT
+* Open the window "Element Library"
+* Scroll down to "Design Kits", and right-click, then "Install"
+* Compact Model Library Package: find the EBeam_vxxxx.CML file in the PDK, located in the "tech/EBeam" folder.
+* Destination Folder: can be anywhere on your computer.
+* Disable expression checking (see above, "expressioncheckoff;" in the Script Prompt window).
+
+
+
+# Alternative installation instructions for Part 2:
 
 ## Part 2 - Install SiEPIC-EBeam-PDK using GitHub
 
@@ -63,11 +79,3 @@ Open KLayout, then menu item Tools | Manage Packages
 * You can use the [symbolic_links.bat](https://github.com/SiEPIC/SiEPIC_EBeam_PDK/tree/master/Developers) (for Windows) or [symbolic_links.sh](https://github.com/SiEPIC/SiEPIC_EBeam_PDK/tree/master/Developers) (for Mac OSX) installation scripts to complete this step
 * [Create symbolic links of SiEPIC-Tools and SiEPIC_EBeam_PDK.](https://www.youtube.com/watch?v=Y5a9kZVgZns)
 ** example above is for the manual installation of SiEPIC-Tools package, you must repeat the same process for installing any other SiEPIC package (e.g., SiEPIC_EBeam_PDK) by creating a symbolic link to the klayout_dot_config file in the repository.
-
-
-## Part 3 - Install the SiPIC-EBeam Compact Model Library (CML) in Lumerical INTERCONNECT manually:
-* Open Lumerical INTERCONNECT
-* Open the window "Element Library"
-* Scroll down to "Design Kits", and right-click, then "Install"
-* Compact Model Library Package: find the EBeam_vxxxx.CML file in the PDK, located in the "tech/EBeam" folder.
-* Destination Folder: can be anywhere on your computer.

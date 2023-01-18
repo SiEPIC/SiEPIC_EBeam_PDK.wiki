@@ -1,5 +1,7 @@
 # Component Library description
 
+Some of the components are decribed below, and others have descriptions in subfolders in the [Documentation folder](https://github.com/SiEPIC/SiEPIC_EBeam_PDK/tree/master/Documentation).
+
 List of components:
 * [Waveguides](#waveguides)
 * [Grating Couplers](#grating-couplers)

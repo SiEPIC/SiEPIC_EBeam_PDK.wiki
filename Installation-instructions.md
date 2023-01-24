@@ -45,6 +45,18 @@ Open KLayout, then menu item Tools | Manage Packages
 * Close INTERCONNECT so that the library information and settings are saved.
 
 
+## Part 4 - Verify using an example layout
+
+* Purpose: verify that all these tools (KLayout, SiEPIC-Tools, the EBeam PDK, and Lumerical INTERCONNECT) are working together with an example
+* Open KLayout
+* Create a new layout, menu File > New Layout, Technology = EBeam
+* menu SiEPIC > Example Layouts > Double-bus ring resonator sweep (EBeam)
+  * you should see a layout consisting of many test structures of grating coupers and ring resonators
+* Save the layout
+* menu SiEPIC > Simulation, Circuits > Circuit Simulation: Lumerical INTERCONNECT
+  * Choose one of the circuits (opt_in labels) to simulate; default is ok.
+  * Lumerical INTERCONNECT should load, and you should see an optical transmission spectrum
+
 # Alternative installation instructions for Part 2:
 
 ## Part 2 - Install SiEPIC-EBeam-PDK using GitHub

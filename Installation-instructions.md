@@ -16,6 +16,8 @@ Open KLayout, then menu item Tools | Manage Packages
 
   * Note: If you receive an error "Error downloading file", please report it to the [KLayout developer](https://github.com/KLayout/klayout/issues/973), and install the package using GitHub (instructions below). 
 
+* Windows users: Install the **'Windows_Python_packages_for_KLayout'** pakage
+
 * Restart KLayout
 
 * You should see a new menu item, "SiEPIC" with the version number

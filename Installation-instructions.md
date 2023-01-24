@@ -66,7 +66,7 @@ Open KLayout, then menu item Tools | Manage Packages
 * Start KLayout
 * Menu Tools > Manage Technologies
 * In the window on the left (Technologies), right click, then Import Technology
-* Navigate to your GitHub folder and select GitHub / SiEPIC_EBeam_PDK / klayout_dot_config / tech / EBeam / EBeam.lyt. 
+* Navigate to your GitHub folder and select GitHub / SiEPIC_EBeam_PDK / klayout / EBeam / EBeam.lyt. 
 * Create a new layout, menu File > New Layout, Technology = EBeam
 
 #### PDK Updates via GitHub

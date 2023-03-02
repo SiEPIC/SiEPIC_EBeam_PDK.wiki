@@ -24,7 +24,18 @@ Open KLayout, then menu item Tools | Manage Packages
 
 * Check back periodically in the Package Manager for updates
 
-## Part 3 - Install the SiPIC-EBeam Compact Model Library (CML) in Lumerical INTERCONNECT
+## Part 3 - Verify KLayout + SiEPIC, using an example layout
+
+* Purpose: verify that all these tools (KLayout, SiEPIC-Tools, the EBeam PDK) are working together with an example
+* Open KLayout
+* menu SiEPIC > Example Layouts > Mach-Zehnder Interferometer (EBeam)
+  * you should see a layout consisting of a test structure with grating coupers and an interferometer
+* menu SiEPIC > Simulation, Circuits > Circuit Simulation: OPICS
+  * Choose one of the circuits (opt_in labels) to simulate; default is ok.
+  * The [OPICS circuit simulator](https://github.com/SiEPIC/opics) should run, and you should see an optical transmission spectrum appear in your web browser
+
+
+## Part 4 - Install the SiPIC-EBeam Compact Model Library (CML) in Lumerical INTERCONNECT
 
 * You need Lumerical INTERCONNECT installed, and you need a license feature called "INTERCONNECT and Automation API" available.
 
@@ -47,11 +58,10 @@ Open KLayout, then menu item Tools | Manage Packages
 * Close INTERCONNECT so that the library information and settings are saved.
 
 
-## Part 4 - Verify using an example layout
+## Part 5 - Verify KLayout + SiEPIC + Lumerical integration, using an example layout
 
 * Purpose: verify that all these tools (KLayout, SiEPIC-Tools, the EBeam PDK, and Lumerical INTERCONNECT) are working together with an example
 * Open KLayout
-* Create a new layout, menu File > New Layout, Technology = EBeam
 * menu SiEPIC > Example Layouts > Double-bus ring resonator sweep (EBeam)
   * you should see a layout consisting of many test structures of grating coupers and ring resonators
 * Save the layout
@@ -89,7 +99,7 @@ Open KLayout, then menu item Tools | Manage Packages
 
 
 
-# Alternative installation instructions for Part 3:
+# Alternative installation instructions for Part 4:
 
 ## Part 3 - Install the SiPIC-EBeam Compact Model Library (CML) in Lumerical INTERCONNECT via KLayout
 
@@ -99,14 +109,6 @@ Open KLayout, then menu item Tools | Manage Packages
 
 * INTERCONNECT should open, and you should get a confirmation that the library is loaded
 
-* Disable expression checking (see above, "expressioncheckoff;" in the Script Prompt window).
-
-
-* Open Lumerical INTERCONNECT
-* Open the window "Element Library"
-* Scroll down to "Design Kits", and right-click, then "Install"
-* Compact Model Library Package: find the EBeam_vxxxx.CML file in the PDK, located in the "tech/EBeam" folder.
-* Destination Folder: can be anywhere on your computer.
 * Disable expression checking (see above, "expressioncheckoff;" in the Script Prompt window).
 
 

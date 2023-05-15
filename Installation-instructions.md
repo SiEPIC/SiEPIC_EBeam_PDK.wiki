@@ -66,9 +66,9 @@ Open KLayout, then menu item Tools | Manage Packages
   * Choose one of the circuits (opt_in labels) to simulate; default is ok.
   * Lumerical INTERCONNECT should load, and you should see an optical transmission spectrum
 
-# Alternative installation instructions for Part 2:
+# Alternative installation instructions:
 
-## Part 2 - Install SiEPIC-EBeam-PDK using GitHub
+## Alternative to Part 2 - Install SiEPIC-EBeam-PDK using GitHub
 
 * This method allows you to fetch the latest version of the package by fetching it directory from the repository.  This alternate installation method downloads the files from GitHub, and makes them available to KLayout either by telling KLayout where to find them, or by creating symbolic links from your local GitHub folder to the KLayout folder.
 
@@ -95,8 +95,6 @@ Open KLayout, then menu item Tools | Manage Packages
 ** example above is for the manual installation of SiEPIC-Tools package, you must repeat the same process for installing any other SiEPIC package (e.g., SiEPIC_EBeam_PDK) by creating a symbolic link to the klayout_dot_config file in the repository.
 
 
-
-# Alternative installation instructions:
 
 ## Alternative to Part 4 - Install the SiPIC-EBeam Compact Model Library (CML) in Lumerical INTERCONNECT
 

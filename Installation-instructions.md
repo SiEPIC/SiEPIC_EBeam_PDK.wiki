@@ -36,27 +36,23 @@ Open KLayout, then menu item Tools | Manage Packages
   * The [OPICS circuit simulator](https://github.com/SiEPIC/opics) should run, and you should see an optical transmission spectrum appear in your web browser
 
 
-## Part 4 - Install the SiPIC-EBeam Compact Model Library (CML) in Lumerical INTERCONNECT
 
-* You need Lumerical INTERCONNECT installed, and you need a license feature called "INTERCONNECT and Automation API" available.
+## Part 4 - Install the SiPIC-EBeam Compact Model Library (CML) in Lumerical INTERCONNECT via KLayout
 
-* Open Lumerical INTERCONNECT
+* Requirements:
+  * You need Lumerical INTERCONNECT installed, and you need a license feature called "INTERCONNECT and Automation API" available.
 
-* Open the window "Element Library"
+* Create a new layout (File | New), and choose EBeam as the technology, top cell = test.
 
-* Scroll down to "Design Kits", and right-click, then "Install"
-
-* Compact Model Library Package: find the EBeam_vxxxx.CML file in the PDK, located in your home directory's KLayout / salt / siepic_ebeam_pdk / EBeam folder, or which can be downloaded from [GitHub](https://github.com/SiEPIC/SiEPIC_EBeam_PDK/tree/master/klayout/EBeam).
-
-* Destination Folder: can be anywhere (not temporary) on your computer.
-
+* then menu item, SiEPIC | Simulation, Circuits | Setup Lumerical INTERCONNECT Compact Model Library
+  * INTERCONNECT should open, and you should get a confirmation that the library is loaded
+  * If this step fails, please try the manual installation procedure, described below in "Alternative installation instructions"
 
 * Disable expression checking
   - The EBeam CML uses variables and expression for Monte Carlo simulations. The variables are only defined when KLayout calls INTERCONNECT to run the simulations.  The new version of INTERCONNECT checks for undefined variables. When creating simulations in INTERCONNECT alone, there may be errors preventing the simulation (e.g. Unable to evaluate expression '%MC_uniformity_width%').  The solution is to disable expression checking, which can be done by turning off the "Validate expressions prior to running simulation" in the Options window.  
   - Or, type in "expressioncheckoff;" in the Script Prompt window.
   - ![image002](https://user-images.githubusercontent.com/15843200/192064889-36b4463b-5a31-403c-9ce3-d85f5ed8acef.png)
 
-* Close INTERCONNECT so that the library information and settings are saved.
 
 
 ## Part 5 - Verify KLayout + SiEPIC + Lumerical integration, using an example layout
@@ -100,17 +96,27 @@ Open KLayout, then menu item Tools | Manage Packages
 
 
 
-# Alternative installation instructions for Part 4:
+# Alternative installation instructions:
 
-## Part 3 - Install the SiPIC-EBeam Compact Model Library (CML) in Lumerical INTERCONNECT via KLayout
+## Alternative to Part 4 - Install the SiPIC-EBeam Compact Model Library (CML) in Lumerical INTERCONNECT
 
-* Create a new layout (File | New), and choose EBeam as the technology, top cell = test.
 
-* then menu item, SiEPIC | Simulation, Circuits | Setup Lumerical INTERCONNECT Compact Model Library
+* You need Lumerical INTERCONNECT installed, and you need a license feature called "INTERCONNECT and Automation API" available.
 
-* INTERCONNECT should open, and you should get a confirmation that the library is loaded
+* Open Lumerical INTERCONNECT
+
+* Open the window "Element Library"
+
+* Scroll down to "Design Kits", and right-click, then "Install"
+
+* Compact Model Library Package: find the latest EBeam_vxxxx.CML files in the PDK, which can be downloaded from [GitHub](https://github.com/SiEPIC/SiEPIC_EBeam_PDK/tree/master/Lumerical_EBeam_CML).
+
+* Destination Folder: can be anywhere (not temporary) on your computer.
 
 * Disable expression checking (see above, "expressioncheckoff;" in the Script Prompt window).
+
+* Close INTERCONNECT so that the library information and settings are saved.
+
 
 
 

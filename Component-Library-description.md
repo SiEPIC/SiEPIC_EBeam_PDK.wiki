@@ -146,9 +146,10 @@ List of components:
 
 
 
-## Y-Branch
+## Y-Branch 1x2 splitter / 2x1 combiner
 
-* CML model: **ebeam_y_1550**
+### Zhang et al
+* Component: **ebeam_y_1550**
 * Description: 50/50% splitter. Useful for splitting light, Mach-Zehner Interferometers, etc.  The layout parameters for the device were taken from the journal paper below, and implemented in EBeam lithography.
 * Performance: Excess loss <1 dB.
 * Design tools & methodology: FDTD(Lumerical FDTD Solutions)
@@ -168,6 +169,11 @@ List of components:
   </tr>
 </table></div>
 
+### Dream Photonics 1x2 splitter
+* Component: **ebeam_dream_splitter_1x2_te1550**, Library: **EBeam-Dream**
+* Description: a 1x2 splitter or 2x1 combiner. Useful for splitting light, Mach-Zehner Interferometers, etc.  
+* Performance: Excess loss <0.1 dB.
+* More information: [pdk@dreamphotonics.com](mailto:pdk@dreamphotonics.com)
 
 ## Broadband Directional Coupler
 

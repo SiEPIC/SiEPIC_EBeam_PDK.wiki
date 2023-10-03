@@ -146,7 +146,9 @@ List of components:
 
 
 
-## Y-Branch 1x2 splitter / 2x1 combiner
+## Y-Branch
+
+The Y-Branch is useful as a 1x2 splitter or a 2x1 combiner.
 
 ### Zhang et al
 * Component: **ebeam_y_1550**
@@ -155,25 +157,12 @@ List of components:
 * Design tools & methodology: FDTD(Lumerical FDTD Solutions)
 * Reference: Y Zhang, et al., “A compact and low loss Y-junction for submicron silicon waveguide”, Opt. Express, 21/1, pp. 1310-1316 (2013) http://dx.doi.org/10.1364/OE.21.001310
 
-<div class="tg-wrap"><table>
-  <tr>
-    <th colspan="3"></th>
-  </tr>
-  <tr>
-    <td> <figure>
-  <img src="https://i.imgsafe.org/6fbf586.jpg" alt="1" width ="300" ><br>
-</figure></td>
-    <td><figure>
-  <img src="https://i.imgsafe.org/7904e9d.jpg" alt="2" width = "300"  ><br>
-</figure></td>
-  </tr>
-</table></div>
 
 ### Dream Photonics 1x2 splitter
 * Component: **ebeam_dream_splitter_1x2_te1550**, Library: **EBeam-Dream**
 * Description: a 1x2 splitter or 2x1 combiner. Useful for splitting light, Mach-Zehner Interferometers, etc.  
 * Performance: Excess loss <0.1 dB.
-* More information: [pdk@dreamphotonics.com](mailto:pdk@dreamphotonics.com)
+* Provided by: [Dream Photonics Inc.](www.dreamphotonics.com), for more information: [pdk@dreamphotonics.com](mailto:pdk@dreamphotonics.com)
 
 ## Broadband Directional Coupler
 

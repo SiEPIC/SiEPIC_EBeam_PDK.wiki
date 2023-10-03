@@ -163,7 +163,8 @@ The Y-Branch is useful as a 1x2 splitter or a 2x1 combiner.
 * Description: a 1x2 splitter or 2x1 combiner. Useful for splitting light, Mach-Zehner Interferometers, etc.  
 * Performance: Excess loss <0.1 dB.
 * Compact Model: implemented in Lumerical INTERCONNECT, ebeam_dream.cml ([installation instructions](https://github.com/SiEPIC/SiEPIC_EBeam_PDK/blob/master/klayout/EBeam/CML/Dream/Dream_CML_Installation.md))
-* Provided as a "black box" component by: [Dream Photonics Inc.](http://www.dreamphotonics.com), for more information: [pdk@dreamphotonics.com](mailto:pdk@dreamphotonics.com)
+* Provided as an open-source "black box" component with a simulation compact model. A separate license is required for fabrication. A license for educational use within the [edX Phot1x course](https://www.edx.org/learn/engineering/university-of-british-columbia-silicon-photonics-design-fabrication-and-data-ana) is provided at no cost.
+* by: [Dream Photonics Inc.](http://www.dreamphotonics.com), for more information: [pdk@dreamphotonics.com](mailto:pdk@dreamphotonics.com)
 
 ## Broadband Directional Coupler
 

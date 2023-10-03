@@ -153,8 +153,8 @@ The Y-Branch is useful as a 1x2 splitter or a 2x1 combiner.
 ### Zhang et al
 * Component: **ebeam_y_1550**
 * Description: 50/50% splitter. Useful for splitting light, Mach-Zehner Interferometers, etc.  The layout parameters for the device were taken from the journal paper below, and implemented in EBeam lithography.
-* Performance: Excess loss <1 dB.
-* Design tools & methodology: FDTD(Lumerical FDTD Solutions)
+* Performance: Excess loss <0.3 dB.
+* Design tools & methodology: FDTD (Lumerical FDTD Solutions)
 * Reference: Y Zhang, et al., “A compact and low loss Y-junction for submicron silicon waveguide”, Opt. Express, 21/1, pp. 1310-1316 (2013) http://dx.doi.org/10.1364/OE.21.001310
 
 

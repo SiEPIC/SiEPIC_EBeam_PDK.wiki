@@ -162,7 +162,8 @@ The Y-Branch is useful as a 1x2 splitter or a 2x1 combiner.
 * Component: **ebeam_dream_splitter_1x2_te1550**, Library: **EBeam-Dream**
 * Description: a 1x2 splitter or 2x1 combiner. Useful for splitting light, Mach-Zehner Interferometers, etc.  
 * Performance: Excess loss <0.1 dB.
-* Provided by: [Dream Photonics Inc.](www.dreamphotonics.com), for more information: [pdk@dreamphotonics.com](mailto:pdk@dreamphotonics.com)
+* Compact Model: implemented in Lumerical INTERCONNECT, ebeam_dream.cml ([installation instructions](klayout/EBeam/CML/Dream/Dream_CML_Installation.md))
+* Provided as a "black box" component by: [Dream Photonics Inc.](http://www.dreamphotonics.com), for more information: [pdk@dreamphotonics.com](mailto:pdk@dreamphotonics.com)
 
 ## Broadband Directional Coupler
 

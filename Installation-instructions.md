@@ -75,7 +75,13 @@ Open KLayout, then menu item Tools | Manage Packages
 * Install GitHub Desktop https://desktop.github.com/ (for Windows and Mac OSX users; Linux users need to use git)
 * Install this repo using GitHub Desktop: click on the green button Code > Open in GitHub Desktop
 
-### Install SiEPIC-EBeam-PDK using GitHub and KLayout > Add Technology
+**PDK Updates via GitHub:** 
+
+* Subscribe to PDK updates by clicking on the Watch button at the top
+* To update the PDK, open GitHub Desktop, and click on "Pull Origin"
+  * Restart KLayout
+
+### Option a: Install SiEPIC-EBeam-PDK using GitHub and KLayout > Add Technology
 
 * Start KLayout
 * Menu Tools > Manage Technologies
@@ -83,12 +89,8 @@ Open KLayout, then menu item Tools | Manage Packages
 * Navigate to your GitHub folder and select GitHub / SiEPIC_EBeam_PDK / klayout / EBeam / EBeam.lyt. 
 * Create a new layout, menu File > New Layout, Technology = EBeam
 
-#### PDK Updates via GitHub
-* Subscribe to PDK updates by clicking on the Watch buttom at the top
-* To update the PDK, open GitHub Desktop, and click on "Pull Origin"
-* Restart KLayout
 
-### Install SiEPIC-EBeam-PDK using GitHub and symbolic links
+### Option b: Install SiEPIC-EBeam-PDK using GitHub and symbolic links
 
 * You can use the [symbolic_links.bat](https://github.com/SiEPIC/SiEPIC_EBeam_PDK/tree/master/Developers) (for Windows) or [symbolic_links.sh](https://github.com/SiEPIC/SiEPIC_EBeam_PDK/tree/master/Developers) (for Mac OSX) installation scripts to complete this step
 * [Create symbolic links of SiEPIC-Tools and SiEPIC_EBeam_PDK.](https://www.youtube.com/watch?v=Y5a9kZVgZns)

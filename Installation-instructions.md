@@ -16,8 +16,6 @@ Open KLayout, then menu item Tools | Manage Packages
 
   * Note: If you receive an error "Error downloading file", please report it to the [KLayout developer](https://github.com/KLayout/klayout/issues/973), and install the package using GitHub (instructions below). 
 
-* Windows users: Install the **'Windows_Python_packages_for_KLayout'** pakage
-
 * Restart KLayout
 
 * You should see a new menu item, "SiEPIC" with the version number
@@ -37,7 +35,7 @@ Open KLayout, then menu item Tools | Manage Packages
 
 
 
-## Part 4 - Install the SiPIC-EBeam Compact Model Library (CML) in Lumerical INTERCONNECT via KLayout
+## Part 4 - Install the SiEPIC-EBeam Compact Model Library (CML) in Lumerical INTERCONNECT via KLayout
 
 * Requirements:
   * You need Lumerical INTERCONNECT installed, and you need a license feature called "INTERCONNECT and Automation API" available.
@@ -65,6 +63,10 @@ Open KLayout, then menu item Tools | Manage Packages
 * menu SiEPIC > Simulation, Circuits > Circuit Simulation: Lumerical INTERCONNECT
   * Choose one of the circuits (opt_in labels) to simulate; default is ok.
   * Lumerical INTERCONNECT should load, and you should see an optical transmission spectrum
+
+
+***
+
 
 # Alternative installation instructions:
 

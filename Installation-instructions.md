@@ -28,11 +28,6 @@ Open KLayout, then menu item Tools | Manage Packages
 * Open KLayout
 * menu SiEPIC > Example Layouts > Mach-Zehnder Interferometer (EBeam)
   * you should see a layout consisting of a test structure with grating coupers and an interferometer
-* menu SiEPIC > Simulation, Circuits > Circuit Simulation: OPICS
-  * You may see a dialog window that asks if you want to install plotly, and other Python packages.  Choose “yes”. It may take several minutes for it to download and install the package.
-  * Choose one of the circuits (opt_in labels) to simulate; default is ok.
-  * The [OPICS circuit simulator](https://github.com/SiEPIC/opics) should run, and you should see an optical transmission spectrum appear in your web browser
-
 
 
 ## Part 4 - Install the SiEPIC-EBeam Compact Model Library (CML) in Lumerical INTERCONNECT via KLayout
@@ -119,6 +114,12 @@ Open KLayout, then menu item Tools | Manage Packages
 
 * Close INTERCONNECT so that the library information and settings are saved.
 
+# OPICS circuit simulator
+
+* menu SiEPIC > Simulation, Circuits > Circuit Simulation: OPICS
+  * You may see a dialog window that asks if you want to install plotly, and other Python packages.  Choose “yes”. It may take several minutes for it to download and install the package.
+  * Choose one of the circuits (opt_in labels) to simulate; default is ok.
+  * The [OPICS circuit simulator](https://github.com/SiEPIC/opics) should run, and you should see an optical transmission spectrum appear in your web browser
 
 
 

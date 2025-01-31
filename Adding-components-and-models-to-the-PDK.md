@@ -6,6 +6,7 @@ The implementation uses KLayout and Lumerical INTERCONNECT
 
 ## Install the PDK in developer mode
 - Use the GitHub installation approach for the PDK
+   [[SiEPIC_EBeam_PDK installation|Installation-instructions#alternative-to-part-2---install-siepic-ebeam-pdk-using-github]]
 
 ## Install the compact model library (CML) in INTERCONNECT from KLayout
 - In KLayout:

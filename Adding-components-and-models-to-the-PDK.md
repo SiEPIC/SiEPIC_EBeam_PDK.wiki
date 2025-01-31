@@ -19,9 +19,22 @@ The implementation uses KLayout and Lumerical INTERCONNECT
 ## Install the CML in INTERCONNECT as a Custom library
 
 - in Windows:
-  - The Custom library is in the folder: C:\Users\USERNAME\AppData\Roaming\Custom
+  - Find out where the Custom library folder is
+    - In INTERCONNECT:
+       - in the Elements window, find Custom
+       - right-click Custom and Redirect, to find out the folder location
+       - e.g., C:\Users\Photonics\AppData\Roaming\Custom, replace Photonics with your own user name
   - Create a symbolic link from the GitHub CML folder to the Lumerical Custom folder:
-     - https://www.howtogeek.com/16226/complete-guide-to-symbolic-links-symlinks-on-windows-or-linux/
+     - reference: https://www.howtogeek.com/16226/complete-guide-to-symbolic-links-symlinks-on-windows-or-linux/
+     - Start menu: "cmd" to start Command Prompt, right click "Run as Administrator"
+       - mklink /D C:\Users\Photonics\AppData\Roaming\Custom\EBeam C:\Users\Photonics\Documents\GitHub\SiEPIC_EBeam_PDK\klayout\EBeam\CML\EBeam
+          - replace Photonics with your own user name
+          - where the Technology is EBeam
+
+
+
+
+
      
 
 

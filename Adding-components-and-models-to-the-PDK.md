@@ -39,7 +39,16 @@ The implementation uses KLayout and Lumerical INTERCONNECT
 
 ### Copy & Edit approach
 
-- Example, start with ebeam_splitter_swg_assist_te1550.  
+- Example, start with ebeam_wg_integral_1550
+- Edit: prefix, model
+- Edit other things
+- Right-click on the component, "Copy to Element Library"
+
+### GitHub
+- You should see a new .ice file in the CML folder
+- Commit to GitHub / Pull Request
+
+
 
 
 

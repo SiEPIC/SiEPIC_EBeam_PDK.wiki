@@ -18,7 +18,11 @@ The implementation uses KLayout and Lumerical INTERCONNECT
 
 ## Install the CML in INTERCONNECT as a Custom library
 
-
+- in Windows:
+  - The Custom library is in the folder: C:\Users\USERNAME\AppData\Roaming\Custom
+  - Create a symbolic link from the GitHub CML folder to the Lumerical Custom folder:
+     - https://www.howtogeek.com/16226/complete-guide-to-symbolic-links-symlinks-on-windows-or-linux/
+     
 
 
 

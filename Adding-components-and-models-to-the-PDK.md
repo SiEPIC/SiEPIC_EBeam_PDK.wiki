@@ -29,8 +29,7 @@ The implementation uses KLayout and Lumerical INTERCONNECT
   - Create a symbolic link from the GitHub CML folder to the Lumerical Custom folder:
      - reference: https://www.howtogeek.com/16226/complete-guide-to-symbolic-links-symlinks-on-windows-or-linux/
      - Start menu: "cmd" to start Command Prompt, right click "Run as Administrator"
-       - mklink /D C:\Users\Photonics\AppData\Roaming\Custom\EBeam C:\Users\Photonics\Documents\GitHub\SiEPIC_EBeam_PDK\klayout\EBeam\CML\EBeam
-          - replace Photonics with your own user name
+       - mklink /D %userprofile%\AppData\Roaming\Custom\EBeam %userprofile%\Documents\GitHub\SiEPIC_EBeam_PDK\klayout\EBeam\CML\EBeam
           - where the Technology is EBeam
   - Restart INTERCONNECT, and you should see the Technology under both Custom and Design Kit
 <img width="349" alt="image" src="https://github.com/user-attachments/assets/ff217d25-c399-4eb7-bbaf-21b70612052d" />

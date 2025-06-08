@@ -1,6 +1,8 @@
-# SiEPIC-EBeam-PDK Installation
+# SiEPIC-EBeam-PDK Installation in Graphical Applications
 
-There are three parts: 1) installation of KLayout, 2) installation of SiEPIC-Tools + SiEPIC-EBeam-PDK, and 3) installation of the SiEPIC-EBeam compact model library in Lumerical Interconnect.
+There are three parts: 1) installation of KLayout application, 2) installation of SiEPIC-Tools + SiEPIC-EBeam-PDK in KLayout, and 3) installation of the SiEPIC-EBeam compact model library in Lumerical Interconnect.
+
+The PDK can also be installed in a stand-alone [Python installation](#Python)
 
 ## Part 1 - Install KLayout: version 0.29 or greater
 
@@ -122,4 +124,17 @@ Open KLayout, then menu item Tools | Manage Packages
   * The [OPICS circuit simulator](https://github.com/SiEPIC/opics) should run, and you should see an optical transmission spectrum appear in your web browser
 
 
+
+# Python
+
+Layouts can be generated in Python, in an external environment, using code tools such as VSCode.
+
+Installation for Python use
+ - Use the Python pip manager to install the local packages
+    * pip install siepic_ebeam_pdk
+- Test the installation in Python
+    * python
+    * import siepic_ebeam_pdk
+- Run an example to test
+    * Example .py files in the [Examples](https://github.com/SiEPIC/SiEPIC_EBeam_PDK/tree/master/klayout/EBeam/pymacros/Example_scripted_layouts) folder
 

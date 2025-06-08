@@ -4,7 +4,8 @@ Welcome to the SiEPIC_EBeam_PDK wiki!
 
 ## For users:
 
-* [[PDK installation in KLayout and Lumerical INTERCONNECT|Installation-instructions]]
+* [[PDK installation in the KLayout and Lumerical INTERCONNECT Applications|Installation-instructions]]
+* [[PDK installation in Python|https://github.com/SiEPIC/SiEPIC_EBeam_PDK/wiki/Installation-instructions#Python]]
 * [[Component Library description|Component-Library-description]]
 * [[Fabrication via Electron Beam Lithography|Fabrication-via-Electron-Beam-Lithography]]
 * [[Monte Carlo simulations|Monte-Carlo-simulations]]
